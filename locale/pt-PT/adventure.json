@@ -1,0 +1,268 @@
+{
+ "title": "A Grande Caça ao Ovo",
+ "names": [
+  "a grande caça ao ovo",
+  "a caça ao ovo",
+  "caça ao ovo",
+  "o ovo das vozes"
+ ],
+ "about": "O ovo de ouro das vozes foi roubado pela Cloud, uma empresa que quer que todas as vozes passem pelos seus servidores. Recupera-o!",
+ "intro": [
+  "É a manhã da Festa das Vozes em Vilaberta – mas o ovo de ouro das vozes desapareceu do seu pedestal na praça!",
+  "Só ficou um autocolante: \"Propriedade da Cloud. Todos os direitos reservados.\" Alguém tem de recuperar o ovo antes de a festa começar – e esse alguém és tu."
+ ],
+ "win": [
+  "Tiras o ovo de ouro do cofre e levas-o de volta até Vilaberta. A cidade inteira espera na praça.",
+  "Pões o ovo no pedestal, ele brilha, e todas as vozes da cidade cantam ao mesmo tempo – em todas as suas línguas, sem ninguém a ouvir às escondidas. A festa pode começar. Conseguiste!"
+ ],
+ "room.square.name": "a praça",
+ "room.square.names": [
+  "praça",
+  "a praça",
+  "praça central",
+  "vilaberta"
+ ],
+ "room.square.description": "A praça de Vilaberta, enfeitada para a Festa das Vozes. Bandeirinhas e lanternas por todo o lado – e no meio um pedestal vazio.",
+ "room.market.name": "o mercado de plugins",
+ "room.market.names": [
+  "mercado de plugins",
+  "mercado",
+  "o mercado"
+ ],
+ "room.market.description": "O mercado de plugins. Bancas cheias de plugins: orelhas, bocas, lâmpadas e engenhocas, que podem ser todas desmontadas.",
+ "room.tower.name": "a torre dos tradutores",
+ "room.tower.names": [
+  "torre dos tradutores",
+  "torre",
+  "a torre"
+ ],
+ "room.tower.description": "A torre dos tradutores. Aqui em cima, gente de todos os países, sentada em mesas compridas, transforma palavras de uma língua noutra.",
+ "room.maze.name": "o labirinto da privacidade",
+ "room.maze.names": [
+  "labirinto da privacidade",
+  "labirinto",
+  "o labirinto"
+ ],
+ "room.maze.description": "O labirinto da privacidade: sebes altas, caminhos estreitos e a sensação de que alguém conta cada passo que dás.",
+ "room.gate.name": "o portão da Cloud",
+ "room.gate.names": [
+  "portão da cloud",
+  "portão",
+  "o portão"
+ ],
+ "room.gate.description": "Um portão branco enorme com o logótipo de uma nuvem. Atrás dele, uma torre brilhante desaparece nas nuvens.",
+ "room.vault.name": "o cofre",
+ "room.vault.names": [
+  "cofre",
+  "o cofre",
+  "sala do tesouro",
+  "a sala do tesouro"
+ ],
+ "room.vault.description": "O cofre da Cloud: paredes brancas, servidores a zumbir e vozes do mundo inteiro fechadas em caixinhas.",
+ "room.festival.name": "a festa",
+ "room.festival.names": [
+  "festa",
+  "a festa",
+  "casa"
+ ],
+ "room.festival.description": "A festa.",
+ "item.pedestal.name": "o pedestal",
+ "item.pedestal.names": [
+  "pedestal",
+  "o pedestal"
+ ],
+ "item.pedestal.description": "Um pedestal de pedra vazio. Um autocolante diz: \"Propriedade da Cloud. Todos os direitos reservados.\"",
+ "item.fountain.name": "a fonte",
+ "item.fountain.names": [
+  "fonte",
+  "a fonte",
+  "poço",
+  "o poço"
+ ],
+ "item.fountain.description": "Uma fonte em forma de orelha grande. As pessoas atiram moedas para dar sorte.",
+ "item.fountain.here": "Uma fonte borbulha na beira da praça.",
+ "item.coin.name": "a moeda",
+ "item.coin.names": [
+  "moeda",
+  "a moeda",
+  "moeda de ouro",
+  "dinheiro"
+ ],
+ "item.coin.description": "Uma moeda brilhante tirada da fonte.",
+ "item.coin.here": "Uma moeda brilha entre as pedras do chão.",
+ "item.trader.name": "o mercador",
+ "item.trader.names": [
+  "mercador",
+  "o mercador",
+  "mercador de plugins",
+  "vendedor",
+  "o vendedor"
+ ],
+ "item.trader.description": "O mercador de plugins. \"Tudo o que vendo é aberto\", diz ele. \"Podes ver como funciona – e arranjá-lo tu mesmo.\"",
+ "item.trader.here": "Um mercador com um casaco de remendos atende a banca mais movimentada.",
+ "item.stall.name": "a banca",
+ "item.stall.names": [
+  "banca",
+  "a banca",
+  "banca de tralha",
+  "barraca",
+  "a barraca"
+ ],
+ "item.stall.description": "Uma banca cheia de tralha, metade feita de vidro.",
+ "item.stall.here": "Ao lado dele há uma banca cheia de tralha.",
+ "item.jar.name": "o pote",
+ "item.jar.names": [
+  "pote",
+  "o pote",
+  "pote de vidro",
+  "frasco",
+  "o frasco"
+ ],
+ "item.jar.description": "Um frasco de bolachas vazio com uma tampa bem fechada. A etiqueta diz: \"Esvazia-me quando quiseres.\"",
+ "item.jar.here": "Em cima da banca há um pote vazio.",
+ "item.lamp.name": "a lâmpada",
+ "item.lamp.names": [
+  "lâmpada",
+  "a lâmpada",
+  "lanterna",
+  "a lanterna",
+  "plugin lâmpada"
+ ],
+ "item.lamp.description": "Um plugin lâmpada. A luz é forte – e mais ninguém fica a saber para onde a apontas.",
+ "item.lamp.here": "Em cima do balcão há uma lâmpada.",
+ "item.translators.name": "os tradutores",
+ "item.translators.names": [
+  "tradutores",
+  "os tradutores",
+  "tradutora",
+  "a tradutora",
+  "tradutor",
+  "o tradutor"
+ ],
+ "item.translators.description": "Voluntários de todos os países que traduzem as palavras da cidade para as suas próprias línguas – de graça, porque querem que todos entendam.",
+ "item.translators.here": "Nas mesas compridas, os tradutores debruçam-se sobre os papéis.",
+ "item.phrasebook.name": "o guia de conversação",
+ "item.phrasebook.names": [
+  "guia de conversação",
+  "o guia de conversação",
+  "guia",
+  "o guia",
+  "livro",
+  "o livro"
+ ],
+ "item.phrasebook.description": "Um guia do juridiquês para palavras normais. \"Termos e condições\" quer dizer \"o que eles fazem realmente com a tua voz\".",
+ "item.phrasebook.here": "Em cima da mesa há um pequeno guia de conversação.",
+ "item.cookies.name": "os cookies",
+ "item.cookies.names": [
+  "cookies",
+  "os cookies",
+  "biscoitos",
+  "os biscoitos",
+  "bolachas",
+  "cookies de rastreamento"
+ ],
+ "item.cookies.description": "Cookies de rastreio! Seguem-te para todo o lado e apontam cada passo que dás.",
+ "item.cookies.here": "Um enxame de cookies minúsculos bloqueia o caminho, aos risinhos.",
+ "item.guard.name": "o guarda",
+ "item.guard.names": [
+  "guarda",
+  "o guarda",
+  "robô",
+  "o robô",
+  "robot",
+  "o robot"
+ ],
+ "item.guard.description": "O guarda da Cloud. Só fala em frases compridíssimas com letra miudinha.",
+ "item.guard.here": "Diante do portão há um grande robot guarda.",
+ "item.egg.name": "o ovo de ouro das vozes",
+ "item.egg.names": [
+  "ovo de ouro das vozes",
+  "o ovo de ouro das vozes",
+  "ovo das vozes",
+  "ovo",
+  "o ovo",
+  "ovo de ouro",
+  "o ovo de ouro"
+ ],
+ "item.egg.description": "O ovo de ouro das vozes – preto e dourado, com uma onda sonora vermelha e quatro letras: O, V, O, S. É de todos.",
+ "item.egg.here": "Numa almofada atrás de um vidro está o ovo de ouro das vozes!",
+ "exit.square.market.names": [
+  "à esquerda"
+ ],
+ "exit.square.market.here": "À esquerda fica o mercado de plugins.",
+ "exit.square.tower.names": [
+  "acima",
+  "para cima",
+  "a escada"
+ ],
+ "exit.square.tower.here": "Subindo uma escada em caracol fica a torre dos tradutores.",
+ "exit.square.maze.names": [
+  "as sebes"
+ ],
+ "exit.square.maze.here": "Atrás da praça começa o labirinto da privacidade.",
+ "exit.market.square.names": [
+  "voltar"
+ ],
+ "exit.market.square.here": "O caminho de volta à praça.",
+ "exit.tower.square.names": [
+  "voltar",
+  "para baixo"
+ ],
+ "exit.tower.square.here": "A escada desce de volta à praça.",
+ "exit.maze.square.names": [
+  "voltar"
+ ],
+ "exit.maze.square.here": "O caminho de volta à praça.",
+ "exit.maze.gate.names": [
+  "fora",
+  "em frente"
+ ],
+ "exit.maze.gate.here": "Atrás do labirinto vê-se um portão branco enorme.",
+ "exit.gate.maze.names": [
+  "voltar"
+ ],
+ "exit.gate.maze.here": "O caminho de volta ao labirinto.",
+ "exit.gate.vault.names": [
+  "dentro"
+ ],
+ "exit.gate.vault.here": "O portão leva ao cofre da Cloud.",
+ "exit.vault.gate.names": [
+  "voltar",
+  "fora"
+ ],
+ "exit.vault.gate.here": "O caminho de volta até ao portão.",
+ "exit.vault.festival.names": [
+  "para casa"
+ ],
+ "exit.vault.festival.here": "O caminho para casa, para Vilaberta e a festa.",
+ "say.maze_dark": "Entre as sebes está um breu total. Sem luz não entras no labirinto.",
+ "say.cookies_block": "Os cookies esvoaçam à volta das tuas pernas aos risinhos. \"Só estamos aqui para melhorar a tua experiência!\" Não consegues passar.",
+ "say.guard_blocks": "\"Alto\", diz o guarda. \"Ao leres esta frase concordas que a alínea quatrocentos e doze, parágrafo nove …\" Não para nunca. Não percebes uma palavra.",
+ "say.need_egg": "Sem o ovo, não! A cidade inteira está à espera dele.",
+ "say.fountain_look": "Olhas para dentro da fonte. Entre as pedrinhas há uma moeda brilhante – a sorte de alguém, à espera de ser passada a outro.",
+ "say.trader_lamp": "O mercador morde a moeda e sorri. \"Um preço justo!\" Põe uma lâmpada no balcão. \"Código aberto – podes ver como ilumina.\"",
+ "say.stall_look": "No meio da tralha da banca há um frasco vazio com uma tampa bem fechada.",
+ "say.translators_look": "Uma tradutora levanta os olhos e sorri. \"Vais à Cloud? Então vais precisar disto\", diz, e deixa um pequeno guia de conversação na mesa.",
+ "say.cookies_jar": "Abres o frasco. Os cookies guincham – e um a um saltam lá para dentro. Enroscas bem a tampa. Apagados!",
+ "say.guard_reads": "Levantas o guia e lês ao guarda as palavras dele em linguagem simples. O robot fica calado, pisca e diz: \"Isto … não é nada justo.\" O portão abre-se.",
+ "say.ad_egg": "\"Não, não, não!\", canta a voz melosa. \"Não aceitaste os termos! Esse ovo é nosso – tem o nosso autocolante!\"",
+ "say.ad_gate": "Um ecrã grande ao lado do portão acende-se com um sorriso cor-de-rosa. \"Bem-vindo à Cloud! Connosco tudo é mais fácil. Basta aceitares os termos!\"",
+ "say.ad_vault": "\"Ah, uma visita no cofre!\", canta a voz melosa. \"Não toques em nada. Ou pelo menos aceita primeiro os termos.\"",
+ "say.ad_1": "\"Aceita os termos!\", canta a voz melosa. \"Demora só um segundo – lê-los demora uma eternidade!\"",
+ "say.ad_2": "\"Para quê ter a tua própria voz\", canta a voz melosa, \"se podes alugar a nossa?\"",
+ "say.ad_3": "\"Estamos a ouvir!\", canta a voz melosa. \"Sempre. Para te servir melhor.\"",
+ "say.ad_4": "\"O primeiro mês é grátis!\", canta a voz melosa. \"Depois – logo se vê.\"",
+ "say.ad_5": "\"Basta carregares em sim\", canta a voz melosa. \"Sim, sim, sim. Que bom cliente.\"",
+ "say.hint_money": "No mercado as coisas custam dinheiro.",
+ "say.hint_fountain": "Olha para a fonte na praça.",
+ "say.hint_trader": "No mercado, diz: usa a moeda no mercador.",
+ "say.hint_take_lamp": "Apanha a lâmpada.",
+ "say.hint_cookies": "Os cookies do labirinto precisam de um lugar para ficar.",
+ "say.hint_stall": "Olha para a banca no mercado.",
+ "say.hint_jar": "No labirinto, diz: usa o pote nos cookies.",
+ "say.hint_guard": "O guarda só fala juridiquês.",
+ "say.hint_tower": "Os tradutores da torre podem ajudar.",
+ "say.hint_phrasebook": "No portão, diz: usa o guia no guarda.",
+ "say.hint_egg": "Apanha o ovo no cofre.",
+ "say.hint_go": "Vai para casa, para a festa!"
+}

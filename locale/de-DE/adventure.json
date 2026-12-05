@@ -1,0 +1,289 @@
+{
+ "title": "Die große Eiersuche",
+ "names": [
+  "die große eiersuche",
+  "eiersuche",
+  "das stimmenei",
+  "die jagd nach dem ei"
+ ],
+ "about": "Das goldene Stimmenei wurde von Cloud gestohlen, einer Firma, die alle Stimmen über ihre Server laufen lassen will. Hol es zurück!",
+ "intro": [
+  "Es ist der Morgen des Stimmenfests in Offenstadt – aber das goldene Stimmenei ist von seinem Sockel auf dem Marktplatz verschwunden!",
+  "Nur ein Aufkleber ist zurückgeblieben: \"Eigentum von Cloud. Alle Rechte vorbehalten.\" Jemand muss das Ei zurückholen, bevor das Fest beginnt – und dieser Jemand bist du."
+ ],
+ "win": [
+  "Du trägst das goldene Stimmenei aus dem Tresor und den ganzen Weg zurück nach Offenstadt. Die ganze Stadt wartet auf dem Platz.",
+  "Du stellst das Ei auf den Sockel, es leuchtet, und alle Stimmen der Stadt singen auf einmal – in all ihren Sprachen, und niemand hört heimlich mit. Das Fest kann beginnen. Geschafft!"
+ ],
+ "room.square.name": "der Marktplatz",
+ "room.square.names": [
+  "marktplatz",
+  "den marktplatz",
+  "der marktplatz",
+  "platz",
+  "den platz",
+  "offenstadt"
+ ],
+ "room.square.description": "Der Marktplatz von Offenstadt, geschmückt für das Stimmenfest. Überall Fahnen und Laternen – und in der Mitte ein leerer Sockel.",
+ "room.market.name": "der Plugin-Markt",
+ "room.market.names": [
+  "plugin markt",
+  "markt",
+  "den markt",
+  "der markt"
+ ],
+ "room.market.description": "Der Plugin-Markt. Stände voller Plugins: Ohren, Münder, Lampen und kleine Geräte, die alle auseinandergenommen werden dürfen.",
+ "room.tower.name": "der Übersetzerturm",
+ "room.tower.names": [
+  "übersetzerturm",
+  "den übersetzerturm",
+  "turm",
+  "den turm"
+ ],
+ "room.tower.description": "Der Übersetzerturm. Hier oben sitzen Menschen aus allen Ländern an langen Tischen und machen aus Wörtern einer Sprache Wörter einer anderen.",
+ "room.maze.name": "das Datenschutz-Labyrinth",
+ "room.maze.names": [
+  "datenschutz labyrinth",
+  "labyrinth",
+  "das labyrinth",
+  "irrgarten",
+  "den irrgarten"
+ ],
+ "room.maze.description": "Das Datenschutz-Labyrinth: hohe Hecken, schmale Wege und das Gefühl, dass jemand jeden deiner Schritte zählt.",
+ "room.gate.name": "das Cloud-Tor",
+ "room.gate.names": [
+  "cloud tor",
+  "tor",
+  "das tor"
+ ],
+ "room.gate.description": "Ein riesiges weißes Tor mit einem Wolkenlogo. Dahinter verschwindet ein glänzender Turm in den Wolken.",
+ "room.vault.name": "der Tresor",
+ "room.vault.names": [
+  "tresor",
+  "den tresor",
+  "der tresor",
+  "schatzkammer",
+  "die schatzkammer"
+ ],
+ "room.vault.description": "Clouds Tresor: weiße Wände, summende Server und Stimmen aus aller Welt, eingesperrt in kleine Kästchen.",
+ "room.festival.name": "das Fest",
+ "room.festival.names": [
+  "fest",
+  "das fest",
+  "nach hause"
+ ],
+ "room.festival.description": "Das Fest.",
+ "item.pedestal.name": "der Sockel",
+ "item.pedestal.names": [
+  "sockel",
+  "den sockel",
+  "der sockel"
+ ],
+ "item.pedestal.description": "Ein leerer Steinsockel. Ein Aufkleber sagt: \"Eigentum von Cloud. Alle Rechte vorbehalten.\"",
+ "item.fountain.name": "der Brunnen",
+ "item.fountain.names": [
+  "brunnen",
+  "den brunnen",
+  "springbrunnen",
+  "den springbrunnen"
+ ],
+ "item.fountain.description": "Ein Brunnen in Form eines großen Ohrs. Die Leute werfen Münzen hinein, um Glück zu haben.",
+ "item.fountain.here": "Am Rand des Platzes plätschert ein Brunnen.",
+ "item.coin.name": "die Münze",
+ "item.coin.names": [
+  "münze",
+  "die münze",
+  "goldmünze",
+  "geld"
+ ],
+ "item.coin.description": "Eine glänzende Münze aus dem Brunnen.",
+ "item.coin.here": "Zwischen den Pflastersteinen glänzt eine Münze.",
+ "item.trader.name": "der Händler",
+ "item.trader.names": [
+  "händler",
+  "den händler",
+  "dem händler",
+  "plugin händler",
+  "verkäufer",
+  "den verkäufer"
+ ],
+ "item.trader.description": "Der Plugin-Händler. \"Alles, was ich verkaufe, ist offen,\" sagt er. \"Du kannst sehen, wie es funktioniert – und es selbst reparieren.\"",
+ "item.trader.here": "Ein Händler im Flickenmantel steht am belebtesten Stand.",
+ "item.stall.name": "der Stand",
+ "item.stall.names": [
+  "stand",
+  "den stand",
+  "der stand",
+  "krimskramsstand",
+  "tisch",
+  "den tisch"
+ ],
+ "item.stall.description": "Ein Stand voller Krimskrams, die Hälfte davon aus Glas.",
+ "item.stall.here": "Daneben steht ein Stand voller Krimskrams.",
+ "item.jar.name": "das Glas",
+ "item.jar.names": [
+  "glas",
+  "das glas",
+  "einmachglas",
+  "das einmachglas",
+  "dose",
+  "die dose"
+ ],
+ "item.jar.description": "Ein leeres Keksglas mit einem dichten Deckel. Auf dem Etikett steht: \"Leer mich, wann du willst.\"",
+ "item.jar.here": "Auf dem Stand steht ein leeres Glas.",
+ "item.lamp.name": "die Lampe",
+ "item.lamp.names": [
+  "lampe",
+  "die lampe",
+  "laterne",
+  "die laterne",
+  "lampen plugin"
+ ],
+ "item.lamp.description": "Ein Lampen-Plugin. Ihr Licht ist hell – und niemand sonst erfährt, wohin du leuchtest.",
+ "item.lamp.here": "Auf der Theke liegt eine Lampe.",
+ "item.translators.name": "die Übersetzer",
+ "item.translators.names": [
+  "übersetzer",
+  "die übersetzer",
+  "übersetzerin",
+  "die übersetzerin"
+ ],
+ "item.translators.description": "Freiwillige aus allen Ländern, die die Wörter der Stadt in ihre eigenen Sprachen übersetzen – umsonst, weil sie wollen, dass alle verstehen.",
+ "item.translators.here": "An den langen Tischen beugen sich Übersetzer über ihre Papiere.",
+ "item.phrasebook.name": "der Sprachführer",
+ "item.phrasebook.names": [
+  "sprachführer",
+  "den sprachführer",
+  "dem sprachführer",
+  "buch",
+  "das buch"
+ ],
+ "item.phrasebook.description": "Ein Sprachführer von Juristendeutsch in normale Wörter. \"Allgemeine Geschäftsbedingungen\" heißt \"was sie wirklich mit deiner Stimme machen\".",
+ "item.phrasebook.here": "Auf dem Tisch liegt ein kleiner Sprachführer.",
+ "item.cookies.name": "die Cookies",
+ "item.cookies.names": [
+  "cookies",
+  "die cookies",
+  "den cookies",
+  "kekse",
+  "die kekse",
+  "den keksen",
+  "tracking cookies"
+ ],
+ "item.cookies.description": "Tracking-Cookies! Sie folgen dir überallhin und schreiben jeden deiner Schritte auf.",
+ "item.cookies.here": "Ein Schwarm kleiner Cookies versperrt kichernd den Weg.",
+ "item.guard.name": "die Wache",
+ "item.guard.names": [
+  "wache",
+  "die wache",
+  "der wache",
+  "roboter",
+  "den roboter",
+  "dem roboter",
+  "wachroboter"
+ ],
+ "item.guard.description": "Clouds Wachroboter. Er spricht nur in langen, langen Sätzen im allerkleinsten Kleingedruckten.",
+ "item.guard.here": "Vor dem Tor steht ein großer Wachroboter.",
+ "item.egg.name": "das goldene Stimmenei",
+ "item.egg.names": [
+  "goldene stimmenei",
+  "das goldene stimmenei",
+  "stimmenei",
+  "das stimmenei",
+  "ei",
+  "das ei",
+  "goldene ei",
+  "das goldene ei"
+ ],
+ "item.egg.description": "Das goldene Stimmenei – schwarz und gold, mit einer roten Schallwelle und vier Buchstaben: O, V, O, S. Es gehört allen.",
+ "item.egg.here": "Auf einem Kissen hinter Glas liegt das goldene Stimmenei!",
+ "exit.square.market.names": [
+  "zum markt",
+  "links"
+ ],
+ "exit.square.market.here": "Links liegt der Plugin-Markt.",
+ "exit.square.tower.names": [
+  "zum turm",
+  "hinauf",
+  "rauf"
+ ],
+ "exit.square.tower.here": "Eine Wendeltreppe hinauf steht der Übersetzerturm.",
+ "exit.square.maze.names": [
+  "ins labyrinth",
+  "die hecken"
+ ],
+ "exit.square.maze.here": "Hinter dem Platz beginnen die Hecken des Datenschutz-Labyrinths.",
+ "exit.market.square.names": [
+  "zurück",
+  "zum platz"
+ ],
+ "exit.market.square.here": "Der Weg zurück zum Platz.",
+ "exit.tower.square.names": [
+  "zurück",
+  "runter",
+  "hinunter"
+ ],
+ "exit.tower.square.here": "Die Treppe führt zurück hinunter zum Platz.",
+ "exit.maze.square.names": [
+  "zurück",
+  "zum platz"
+ ],
+ "exit.maze.square.here": "Der Weg zurück zum Platz.",
+ "exit.maze.gate.names": [
+  "zum tor",
+  "raus",
+  "weiter"
+ ],
+ "exit.maze.gate.here": "Hinter den Hecken siehst du ein riesiges weißes Tor.",
+ "exit.gate.maze.names": [
+  "zurück",
+  "ins labyrinth"
+ ],
+ "exit.gate.maze.here": "Der Weg zurück ins Labyrinth.",
+ "exit.gate.vault.names": [
+  "rein",
+  "hinein"
+ ],
+ "exit.gate.vault.here": "Das Tor führt in Clouds Tresor.",
+ "exit.vault.gate.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.vault.gate.here": "Der Weg zurück hinaus zum Tor.",
+ "exit.vault.festival.names": [
+  "nach hause",
+  "heim",
+  "zum fest"
+ ],
+ "exit.vault.festival.here": "Der Weg nach Hause nach Offenstadt und zum Fest.",
+ "say.maze_dark": "Zwischen den Hecken ist es stockdunkel. Ohne Licht gehst du nicht ins Labyrinth.",
+ "say.cookies_block": "Die Cookies schwirren kichernd um deine Beine. \"Wir sind nur hier, um dein Erlebnis zu verbessern!\" Du kommst nicht an ihnen vorbei.",
+ "say.guard_blocks": "\"Halt,\" sagt die Wache. \"Durch das Lesen dieses Satzes stimmst du zu, dass Unterabschnitt vierhundertzwölf, Absatz neun …\" Es geht immer weiter. Du verstehst kein Wort.",
+ "say.need_egg": "Nicht ohne das Ei! Die ganze Stadt wartet darauf.",
+ "say.fountain_look": "Du schaust in den Brunnen. Zwischen den Kieseln liegt eine glänzende Münze – jemandes Glück, das darauf wartet, weitergegeben zu werden.",
+ "say.trader_lamp": "Der Händler beißt auf die Münze und grinst. \"Ein fairer Preis!\" Er legt eine Lampe auf die Theke. \"Open Source – du kannst sehen, wie sie leuchtet.\"",
+ "say.stall_look": "Zwischen all dem Krimskrams auf dem Stand steht ein leeres Glas mit dichtem Deckel.",
+ "say.translators_look": "Eine Übersetzerin schaut auf und lächelt. \"Du willst zu Cloud? Dann brauchst du das hier,\" sagt sie und legt einen kleinen Sprachführer auf den Tisch.",
+ "say.cookies_jar": "Du öffnest das Glas. Die Cookies kreischen – und einer nach dem anderen hüpfen sie hinein. Du schraubst den Deckel fest zu. Gelöscht!",
+ "say.guard_reads": "Du hältst den Sprachführer hoch und liest der Wache ihre Worte in einfacher Sprache vor. Der Roboter verstummt, blinzelt und sagt: \"Das … ist ja überhaupt nicht fair.\" Das Tor schwingt auf.",
+ "say.ad_egg": "\"Nein, nein, nein!\" singt die zuckersüße Stimme. \"Du hast die Bedingungen nicht akzeptiert! Das Ei gehört uns – wir haben einen Aufkleber!\"",
+ "say.ad_gate": "Ein großer Bildschirm neben dem Tor leuchtet mit einem rosa Lächeln auf. \"Willkommen bei Cloud! Bei uns ist alles einfacher. Akzeptiere einfach die Bedingungen!\"",
+ "say.ad_vault": "\"Oh, ein Besucher im Tresor!\" singt die zuckersüße Stimme. \"Nichts anfassen. Oder wenigstens erst die Bedingungen akzeptieren.\"",
+ "say.ad_1": "\"Akzeptiere die Bedingungen!\" singt die zuckersüße Stimme. \"Das dauert nur eine Sekunde – sie zu lesen dauert ewig!\"",
+ "say.ad_2": "\"Warum eine eigene Stimme haben,\" singt die zuckersüße Stimme, \"wenn du unsere mieten kannst?\"",
+ "say.ad_3": "\"Wir hören zu!\" singt die zuckersüße Stimme. \"Immer. Um dich besser zu bedienen.\"",
+ "say.ad_4": "\"Den ersten Monat gratis!\" singt die zuckersüße Stimme. \"Danach – mal sehen.\"",
+ "say.ad_5": "\"Klick einfach ja,\" singt die zuckersüße Stimme. \"Ja, ja, ja. So ein braver Kunde.\"",
+ "say.hint_money": "Auf dem Markt kosten die Dinge Geld.",
+ "say.hint_fountain": "Untersuche den Brunnen auf dem Platz.",
+ "say.hint_trader": "Auf dem Markt sag: benutze die Münze am Händler.",
+ "say.hint_take_lamp": "Nimm die Lampe.",
+ "say.hint_cookies": "Die Cookies im Labyrinth brauchen einen Ort, wo sie hinkönnen.",
+ "say.hint_stall": "Untersuche den Stand auf dem Markt.",
+ "say.hint_jar": "Im Labyrinth sag: benutze das Glas an den Cookies.",
+ "say.hint_guard": "Die Wache spricht nur Juristendeutsch.",
+ "say.hint_tower": "Die Übersetzer im Turm können helfen.",
+ "say.hint_phrasebook": "Am Tor sag: benutze den Sprachführer an der Wache.",
+ "say.hint_egg": "Nimm das Ei im Tresor.",
+ "say.hint_go": "Geh nach Hause zum Fest!"
+}

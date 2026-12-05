@@ -1,0 +1,273 @@
+{
+ "title": "De Grote Eierjacht",
+ "names": [
+  "de grote eierjacht",
+  "eierjacht",
+  "het stemmenei",
+  "de jacht op het ei"
+ ],
+ "about": "Het gouden Stemmenei is gestolen door Cloud, een bedrijf dat alle stemmen via zijn servers wil laten lopen. Haal het terug!",
+ "intro": [
+  "Het is de ochtend van het Stemmenfeest in Openstad – maar het gouden Stemmenei is verdwenen van zijn sokkel op het plein!",
+  "Er is alleen een sticker achtergebleven: \"Eigendom van Cloud. Alle rechten voorbehouden.\" Iemand moet het ei terughalen voordat het feest begint – en die iemand ben jij."
+ ],
+ "win": [
+  "Je draagt het gouden Stemmenei de kluis uit en helemaal terug naar Openstad. De hele stad wacht op het plein.",
+  "Je zet het ei op de sokkel, het gloeit, en alle stemmen van de stad zingen tegelijk – in al hun talen, en niemand luistert stiekem mee. Het feest kan beginnen. Het is je gelukt!"
+ ],
+ "room.square.name": "het plein",
+ "room.square.names": [
+  "plein",
+  "het plein",
+  "marktplein",
+  "openstad"
+ ],
+ "room.square.description": "Het plein van Openstad, versierd voor het Stemmenfeest. Overal vlaggen en lampionnen – en in het midden een lege sokkel.",
+ "room.market.name": "de pluginmarkt",
+ "room.market.names": [
+  "pluginmarkt",
+  "de pluginmarkt",
+  "markt",
+  "de markt"
+ ],
+ "room.market.description": "De pluginmarkt. Kramen vol plugins: oren, monden, lampen en kleine snufjes, die je allemaal uit elkaar mag halen.",
+ "room.tower.name": "de vertalerstoren",
+ "room.tower.names": [
+  "vertalerstoren",
+  "de vertalerstoren",
+  "toren",
+  "de toren"
+ ],
+ "room.tower.description": "De vertalerstoren. Hierboven zitten mensen uit alle landen aan lange tafels woorden van de ene taal in de andere om te zetten.",
+ "room.maze.name": "het privacydoolhof",
+ "room.maze.names": [
+  "privacydoolhof",
+  "het privacydoolhof",
+  "doolhof",
+  "het doolhof"
+ ],
+ "room.maze.description": "Het privacydoolhof: hoge heggen, smalle paadjes en het gevoel dat iemand elke stap telt die je zet.",
+ "room.gate.name": "de Cloud-poort",
+ "room.gate.names": [
+  "cloud poort",
+  "poort",
+  "de poort"
+ ],
+ "room.gate.description": "Een enorme witte poort met een wolkenlogo. Erachter verdwijnt een glimmende toren in de wolken.",
+ "room.vault.name": "de kluis",
+ "room.vault.names": [
+  "kluis",
+  "de kluis",
+  "schatkamer",
+  "de schatkamer"
+ ],
+ "room.vault.description": "De kluis van Cloud: witte muren, zoemende servers en stemmen uit de hele wereld opgesloten in kleine doosjes.",
+ "room.festival.name": "het feest",
+ "room.festival.names": [
+  "feest",
+  "het feest",
+  "naar huis"
+ ],
+ "room.festival.description": "Het feest.",
+ "item.pedestal.name": "de sokkel",
+ "item.pedestal.names": [
+  "sokkel",
+  "de sokkel",
+  "voetstuk",
+  "het voetstuk"
+ ],
+ "item.pedestal.description": "Een lege stenen sokkel. Een sticker zegt: \"Eigendom van Cloud. Alle rechten voorbehouden.\"",
+ "item.fountain.name": "de fontein",
+ "item.fountain.names": [
+  "fontein",
+  "de fontein",
+  "put",
+  "de put"
+ ],
+ "item.fountain.description": "Een fontein in de vorm van een groot oor. Mensen gooien er munten in voor geluk.",
+ "item.fountain.here": "Aan de rand van het plein klatert een fontein.",
+ "item.coin.name": "de munt",
+ "item.coin.names": [
+  "munt",
+  "de munt",
+  "gouden munt",
+  "geld"
+ ],
+ "item.coin.description": "Een glimmende munt uit de fontein.",
+ "item.coin.here": "Tussen de keien glinstert een munt.",
+ "item.trader.name": "de handelaar",
+ "item.trader.names": [
+  "handelaar",
+  "de handelaar",
+  "pluginhandelaar",
+  "verkoper",
+  "de verkoper"
+ ],
+ "item.trader.description": "De pluginhandelaar. \"Alles wat ik verkoop is open,\" zegt hij. \"Je kunt zien hoe het werkt – en het zelf repareren.\"",
+ "item.trader.here": "Bij de drukste kraam staat een handelaar in een lappenjas.",
+ "item.stall.name": "de kraam",
+ "item.stall.names": [
+  "kraam",
+  "de kraam",
+  "rommelkraam",
+  "tafel",
+  "de tafel"
+ ],
+ "item.stall.description": "Een kraam vol prullaria, de helft ervan van glas.",
+ "item.stall.here": "Naast hem staat een kraam vol prullaria.",
+ "item.jar.name": "de pot",
+ "item.jar.names": [
+  "pot",
+  "de pot",
+  "glazen pot",
+  "de glazen pot"
+ ],
+ "item.jar.description": "Een lege koektrommel van glas met een strak deksel. Op het etiket staat: \"Leeg me wanneer je wilt.\"",
+ "item.jar.here": "Op de kraam staat een lege pot.",
+ "item.lamp.name": "de lamp",
+ "item.lamp.names": [
+  "lamp",
+  "de lamp",
+  "lantaarn",
+  "de lantaarn",
+  "lampplugin"
+ ],
+ "item.lamp.description": "Een lampplugin. Het licht is fel – en niemand anders komt te weten waar je hem op richt.",
+ "item.lamp.here": "Op de toonbank ligt een lamp.",
+ "item.translators.name": "de vertalers",
+ "item.translators.names": [
+  "vertalers",
+  "de vertalers",
+  "vertaler",
+  "de vertaler",
+  "vertaalster",
+  "de vertaalster"
+ ],
+ "item.translators.description": "Vrijwilligers uit alle landen die de woorden van de stad in hun eigen taal vertalen – gratis, omdat ze willen dat iedereen het begrijpt.",
+ "item.translators.here": "Aan de lange tafels buigen vertalers zich over hun papieren.",
+ "item.phrasebook.name": "het taalgidsje",
+ "item.phrasebook.names": [
+  "taalgidsje",
+  "het taalgidsje",
+  "taalgids",
+  "de taalgids",
+  "boekje",
+  "het boekje"
+ ],
+ "item.phrasebook.description": "Een taalgids van juristentaal naar gewone woorden. \"Algemene voorwaarden\" betekent \"wat ze echt met je stem doen\".",
+ "item.phrasebook.here": "Op tafel ligt een klein taalgidsje.",
+ "item.cookies.name": "de cookies",
+ "item.cookies.names": [
+  "cookies",
+  "de cookies",
+  "koekjes",
+  "de koekjes",
+  "trackingcookies"
+ ],
+ "item.cookies.description": "Trackingcookies! Ze volgen je overal en schrijven elke stap op die je zet.",
+ "item.cookies.here": "Een zwerm kleine cookies verspert giechelend het pad.",
+ "item.guard.name": "de bewaker",
+ "item.guard.names": [
+  "bewaker",
+  "de bewaker",
+  "robot",
+  "de robot",
+  "bewakingsrobot"
+ ],
+ "item.guard.description": "De bewakingsrobot van Cloud. Hij praat alleen in lange, lange zinnen in de allerkleinste lettertjes.",
+ "item.guard.here": "Voor de poort staat een grote bewakingsrobot.",
+ "item.egg.name": "het gouden Stemmenei",
+ "item.egg.names": [
+  "gouden stemmenei",
+  "het gouden stemmenei",
+  "stemmenei",
+  "het stemmenei",
+  "ei",
+  "het ei",
+  "gouden ei",
+  "het gouden ei"
+ ],
+ "item.egg.description": "Het gouden Stemmenei – zwart en goud, met een rode geluidsgolf en vier letters: O, V, O, S. Het is van iedereen.",
+ "item.egg.here": "Op een kussen achter glas ligt het gouden Stemmenei!",
+ "exit.square.market.names": [
+  "links"
+ ],
+ "exit.square.market.here": "Links ligt de pluginmarkt.",
+ "exit.square.tower.names": [
+  "omhoog",
+  "naar boven",
+  "de trap"
+ ],
+ "exit.square.tower.here": "Een wenteltrap op staat de vertalerstoren.",
+ "exit.square.maze.names": [
+  "de heggen"
+ ],
+ "exit.square.maze.here": "Achter het plein beginnen de heggen van het privacydoolhof.",
+ "exit.market.square.names": [
+  "terug"
+ ],
+ "exit.market.square.here": "De weg terug naar het plein.",
+ "exit.tower.square.names": [
+  "terug",
+  "omlaag",
+  "naar beneden"
+ ],
+ "exit.tower.square.here": "De trap leidt terug naar beneden, naar het plein.",
+ "exit.maze.square.names": [
+  "terug"
+ ],
+ "exit.maze.square.here": "De weg terug naar het plein.",
+ "exit.maze.gate.names": [
+  "verder",
+  "naar buiten"
+ ],
+ "exit.maze.gate.here": "Achter de heggen zie je een enorme witte poort.",
+ "exit.gate.maze.names": [
+  "terug"
+ ],
+ "exit.gate.maze.here": "De weg terug het doolhof in.",
+ "exit.gate.vault.names": [
+  "naar binnen"
+ ],
+ "exit.gate.vault.here": "De poort leidt naar de kluis van Cloud.",
+ "exit.vault.gate.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.vault.gate.here": "De weg terug naar buiten, naar de poort.",
+ "exit.vault.festival.names": [
+  "naar huis",
+  "huis"
+ ],
+ "exit.vault.festival.here": "De weg naar huis, naar Openstad en het feest.",
+ "say.maze_dark": "Tussen de heggen is het pikdonker. Zonder licht ga je het doolhof niet in.",
+ "say.cookies_block": "De cookies zwermen giechelend om je benen. \"We zijn er alleen om je ervaring te verbeteren!\" Je kunt er niet langs.",
+ "say.guard_blocks": "\"Halt,\" zegt de bewaker. \"Door deze zin te lezen ga je ermee akkoord dat subparagraaf vierhonderdtwaalf, lid negen …\" Het gaat maar door. Je verstaat er geen woord van.",
+ "say.need_egg": "Niet zonder het ei! De hele stad wacht erop.",
+ "say.fountain_look": "Je kijkt in de fontein. Tussen de kiezels ligt een glimmende munt – iemands geluk dat wacht om doorgegeven te worden.",
+ "say.trader_lamp": "De handelaar bijt op de munt en grijnst. \"Een eerlijke prijs!\" Hij legt een lamp op de toonbank. \"Open source – je kunt zien hoe hij schijnt.\"",
+ "say.stall_look": "Tussen alle prullaria op de kraam staat een lege pot met een strak deksel.",
+ "say.translators_look": "Een vertaalster kijkt op en glimlacht. \"Ga je naar Cloud? Dan heb je dit nodig,\" zegt ze, en ze legt een klein taalgidsje op tafel.",
+ "say.cookies_jar": "Je maakt de pot open. De cookies gillen – en een voor een springen ze erin. Je draait het deksel er stevig op. Gewist!",
+ "say.guard_reads": "Je houdt het taalgidsje omhoog en leest de bewaker zijn eigen woorden voor in gewone taal. De robot wordt stil, knippert en zegt: \"Dat … is helemaal niet eerlijk.\" De poort zwaait open.",
+ "say.ad_egg": "\"Nee, nee, nee!\" zingt de suikerzoete stem. \"Je hebt de voorwaarden niet geaccepteerd! Dat ei is van ons – we hebben een sticker!\"",
+ "say.ad_gate": "Een groot scherm naast de poort licht op met een roze glimlach. \"Welkom bij Cloud! Alles is makkelijker bij ons. Accepteer gewoon de voorwaarden!\"",
+ "say.ad_vault": "\"O, een bezoeker in de kluis!\" zingt de suikerzoete stem. \"Nergens aankomen. Of accepteer in elk geval eerst de voorwaarden.\"",
+ "say.ad_1": "\"Accepteer de voorwaarden!\" zingt de suikerzoete stem. \"Het duurt maar een seconde – ze lezen duurt eeuwig!\"",
+ "say.ad_2": "\"Waarom een eigen stem,\" zingt de suikerzoete stem, \"als je de onze kunt huren?\"",
+ "say.ad_3": "\"We luisteren!\" zingt de suikerzoete stem. \"Altijd. Om je beter van dienst te zijn.\"",
+ "say.ad_4": "\"De eerste maand gratis!\" zingt de suikerzoete stem. \"Daarna – dat zien we wel.\"",
+ "say.ad_5": "\"Klik gewoon op ja,\" zingt de suikerzoete stem. \"Ja, ja, ja. Wat een brave klant.\"",
+ "say.hint_money": "Op de markt kosten dingen geld.",
+ "say.hint_fountain": "Bekijk de fontein op het plein.",
+ "say.hint_trader": "Zeg op de markt: gebruik de munt op de handelaar.",
+ "say.hint_take_lamp": "Pak de lamp.",
+ "say.hint_cookies": "De cookies in het doolhof hebben een plek nodig.",
+ "say.hint_stall": "Bekijk de kraam op de markt.",
+ "say.hint_jar": "Zeg in het doolhof: gebruik de pot op de cookies.",
+ "say.hint_guard": "De bewaker spreekt alleen juristentaal.",
+ "say.hint_tower": "De vertalers in de toren kunnen helpen.",
+ "say.hint_phrasebook": "Zeg bij de poort: gebruik het taalgidsje op de bewaker.",
+ "say.hint_egg": "Pak het ei in de kluis.",
+ "say.hint_go": "Ga naar huis, naar het feest!"
+}

@@ -1,0 +1,266 @@
+{
+ "title": "La Grande Caccia all'Uovo",
+ "names": [
+  "la grande caccia all'uovo",
+  "la caccia all'uovo",
+  "caccia all'uovo",
+  "l'uovo delle voci"
+ ],
+ "about": "L'uovo d'oro delle voci è stato rubato da Cloud, un'azienda che vuole far passare tutte le voci dai suoi server. Riprendilo!",
+ "intro": [
+  "È la mattina della Festa delle Voci a Cittàperta – ma l'uovo d'oro delle voci è sparito dal suo piedistallo in piazza!",
+  "È rimasta solo un'etichetta adesiva: \"Proprietà di Cloud. Tutti i diritti riservati.\" Qualcuno deve riportare indietro l'uovo prima che cominci la festa – e quel qualcuno sei tu."
+ ],
+ "win": [
+  "Porti l'uovo d'oro fuori dal caveau e fino a Cittàperta. Tutta la città aspetta in piazza.",
+  "Metti l'uovo sul piedistallo, si illumina, e tutte le voci della città cantano insieme – in tutte le loro lingue, senza che nessuno ascolti di nascosto. La festa può cominciare. Ce l'hai fatta!"
+ ],
+ "room.square.name": "la piazza",
+ "room.square.names": [
+  "piazza",
+  "la piazza",
+  "piazza grande",
+  "cittàperta"
+ ],
+ "room.square.description": "La piazza di Cittàperta, addobbata per la Festa delle Voci. Bandierine e lanterne ovunque – e in mezzo un piedistallo vuoto.",
+ "room.market.name": "il mercato dei plugin",
+ "room.market.names": [
+  "mercato dei plugin",
+  "mercato",
+  "il mercato"
+ ],
+ "room.market.description": "Il mercato dei plugin. Bancarelle piene di plugin: orecchie, bocche, lampade e piccoli aggeggi, che si possono tutti smontare.",
+ "room.tower.name": "la torre dei traduttori",
+ "room.tower.names": [
+  "torre dei traduttori",
+  "torre",
+  "la torre"
+ ],
+ "room.tower.description": "La torre dei traduttori. Quassù persone di ogni paese siedono a lunghi tavoli e trasformano le parole di una lingua in un'altra.",
+ "room.maze.name": "il labirinto della privacy",
+ "room.maze.names": [
+  "labirinto della privacy",
+  "labirinto",
+  "il labirinto"
+ ],
+ "room.maze.description": "Il labirinto della privacy: siepi alte, sentieri stretti e la sensazione che qualcuno conti ogni tuo passo.",
+ "room.gate.name": "il cancello di Cloud",
+ "room.gate.names": [
+  "cancello di cloud",
+  "cancello",
+  "il cancello"
+ ],
+ "room.gate.description": "Un enorme cancello bianco con un logo a forma di nuvola. Dietro, una torre lucente sparisce tra le nuvole.",
+ "room.vault.name": "il caveau",
+ "room.vault.names": [
+  "caveau",
+  "il caveau",
+  "camera del tesoro",
+  "la camera del tesoro"
+ ],
+ "room.vault.description": "Il caveau di Cloud: pareti bianche, server che ronzano e voci da tutto il mondo chiuse in piccole scatole.",
+ "room.festival.name": "la festa",
+ "room.festival.names": [
+  "festa",
+  "la festa",
+  "casa"
+ ],
+ "room.festival.description": "La festa.",
+ "item.pedestal.name": "il piedistallo",
+ "item.pedestal.names": [
+  "piedistallo",
+  "il piedistallo"
+ ],
+ "item.pedestal.description": "Un piedistallo di pietra vuoto. Un'etichetta dice: \"Proprietà di Cloud. Tutti i diritti riservati.\"",
+ "item.fountain.name": "la fontana",
+ "item.fountain.names": [
+  "fontana",
+  "la fontana",
+  "pozzo",
+  "il pozzo"
+ ],
+ "item.fountain.description": "Una fontana a forma di grande orecchio. La gente ci butta monete per portafortuna.",
+ "item.fountain.here": "Ai margini della piazza zampilla una fontana.",
+ "item.coin.name": "la moneta",
+ "item.coin.names": [
+  "moneta",
+  "la moneta",
+  "moneta d'oro",
+  "soldi",
+  "i soldi"
+ ],
+ "item.coin.description": "Una moneta lucente presa dalla fontana.",
+ "item.coin.here": "Tra i ciottoli luccica una moneta.",
+ "item.trader.name": "il mercante",
+ "item.trader.names": [
+  "mercante",
+  "il mercante",
+  "mercante di plugin",
+  "venditore",
+  "il venditore"
+ ],
+ "item.trader.description": "Il mercante di plugin. \"Tutto quello che vendo è aperto,\" dice. \"Puoi vedere come funziona – e aggiustarlo da solo.\"",
+ "item.trader.here": "Un mercante con un cappotto rattoppato sta alla bancarella più affollata.",
+ "item.stall.name": "la bancarella",
+ "item.stall.names": [
+  "bancarella",
+  "la bancarella",
+  "bancarella delle cianfrusaglie",
+  "banco",
+  "il banco"
+ ],
+ "item.stall.description": "Una bancarella piena di cianfrusaglie, metà delle quali di vetro.",
+ "item.stall.here": "Accanto a lui c'è una bancarella piena di cianfrusaglie.",
+ "item.jar.name": "il barattolo",
+ "item.jar.names": [
+  "barattolo",
+  "il barattolo",
+  "barattolo di vetro",
+  "vasetto",
+  "il vasetto"
+ ],
+ "item.jar.description": "Un barattolo per biscotti vuoto con un coperchio ben stretto. L'etichetta dice: \"Svuotami quando vuoi.\"",
+ "item.jar.here": "Sulla bancarella c'è un barattolo vuoto.",
+ "item.lamp.name": "la lampada",
+ "item.lamp.names": [
+  "lampada",
+  "la lampada",
+  "lanterna",
+  "la lanterna",
+  "plugin lampada"
+ ],
+ "item.lamp.description": "Un plugin lampada. La sua luce è forte – e nessun altro sa dove la punti.",
+ "item.lamp.here": "Sul bancone c'è una lampada.",
+ "item.translators.name": "i traduttori",
+ "item.translators.names": [
+  "traduttori",
+  "i traduttori",
+  "traduttrice",
+  "la traduttrice",
+  "traduttore",
+  "il traduttore"
+ ],
+ "item.translators.description": "Volontari di ogni paese che traducono le parole della città nelle loro lingue – gratis, perché vogliono che tutti capiscano.",
+ "item.translators.here": "Ai lunghi tavoli i traduttori sono chini sulle loro carte.",
+ "item.phrasebook.name": "il frasario",
+ "item.phrasebook.names": [
+  "frasario",
+  "il frasario",
+  "libretto",
+  "il libretto",
+  "libro",
+  "il libro"
+ ],
+ "item.phrasebook.description": "Un frasario dal legalese alle parole di tutti i giorni. \"Termini e condizioni\" vuol dire \"quello che fanno davvero con la tua voce\".",
+ "item.phrasebook.here": "Sul tavolo c'è un piccolo frasario.",
+ "item.cookies.name": "i cookie",
+ "item.cookies.names": [
+  "cookie",
+  "i cookie",
+  "biscotti",
+  "i biscotti",
+  "cookie traccianti"
+ ],
+ "item.cookies.description": "Cookie traccianti! Ti seguono ovunque e annotano ogni passo che fai.",
+ "item.cookies.here": "Uno sciame di piccoli cookie blocca il sentiero ridacchiando.",
+ "item.guard.name": "la guardia",
+ "item.guard.names": [
+  "guardia",
+  "la guardia",
+  "robot",
+  "il robot",
+  "robot guardiano"
+ ],
+ "item.guard.description": "Il robot guardiano di Cloud. Parla solo con frasi lunghe, lunghissime, scritte in caratteri minuscoli.",
+ "item.guard.here": "Davanti al cancello c'è un grosso robot guardiano.",
+ "item.egg.name": "l'uovo d'oro delle voci",
+ "item.egg.names": [
+  "uovo d'oro delle voci",
+  "l'uovo d'oro delle voci",
+  "uovo delle voci",
+  "uovo",
+  "l'uovo",
+  "uovo d'oro",
+  "l'uovo d'oro"
+ ],
+ "item.egg.description": "L'uovo d'oro delle voci – nero e oro, con un'onda sonora rossa e quattro lettere: O, V, O, S. Appartiene a tutti.",
+ "item.egg.here": "Su un cuscino dietro un vetro c'è l'uovo d'oro delle voci!",
+ "exit.square.market.names": [
+  "a sinistra"
+ ],
+ "exit.square.market.here": "A sinistra c'è il mercato dei plugin.",
+ "exit.square.tower.names": [
+  "su",
+  "la scala"
+ ],
+ "exit.square.tower.here": "In cima a una scala a chiocciola si trova la torre dei traduttori.",
+ "exit.square.maze.names": [
+  "le siepi"
+ ],
+ "exit.square.maze.here": "Dietro la piazza cominciano le siepi del labirinto della privacy.",
+ "exit.market.square.names": [
+  "indietro"
+ ],
+ "exit.market.square.here": "La strada per tornare in piazza.",
+ "exit.tower.square.names": [
+  "indietro",
+  "giù"
+ ],
+ "exit.tower.square.here": "La scala riporta giù in piazza.",
+ "exit.maze.square.names": [
+  "indietro"
+ ],
+ "exit.maze.square.here": "La strada per tornare in piazza.",
+ "exit.maze.gate.names": [
+  "fuori",
+  "avanti"
+ ],
+ "exit.maze.gate.here": "Dietro le siepi vedi un enorme cancello bianco.",
+ "exit.gate.maze.names": [
+  "indietro"
+ ],
+ "exit.gate.maze.here": "La strada per tornare nel labirinto.",
+ "exit.gate.vault.names": [
+  "dentro"
+ ],
+ "exit.gate.vault.here": "Il cancello porta al caveau di Cloud.",
+ "exit.vault.gate.names": [
+  "indietro",
+  "fuori"
+ ],
+ "exit.vault.gate.here": "La strada per tornare fuori al cancello.",
+ "exit.vault.festival.names": [
+  "a casa"
+ ],
+ "exit.vault.festival.here": "La strada di casa, verso Cittàperta e la festa.",
+ "say.maze_dark": "Tra le siepi è buio pesto. Senza luce nel labirinto non ci entri.",
+ "say.cookies_block": "I cookie ti sciamano intorno alle gambe ridacchiando. \"Siamo qui solo per migliorare la tua esperienza!\" Non riesci a passare.",
+ "say.guard_blocks": "\"Alt,\" dice la guardia. \"Leggendo questa frase accetti che il sottoparagrafo quattrocentododici, comma nove …\" Va avanti all'infinito. Non capisci una parola.",
+ "say.need_egg": "Non senza l'uovo! Tutta la città lo aspetta.",
+ "say.fountain_look": "Guardi nella fontana. Tra i sassolini c'è una moneta lucente – la fortuna di qualcuno, che aspetta di essere passata a un altro.",
+ "say.trader_lamp": "Il mercante morde la moneta e sorride. \"Un prezzo onesto!\" Mette una lampada sul bancone. \"Open source – puoi vedere come fa luce.\"",
+ "say.stall_look": "Tra tutte le cianfrusaglie della bancarella c'è un barattolo vuoto con un coperchio ben stretto.",
+ "say.translators_look": "Una traduttrice alza lo sguardo e sorride. \"Vai da Cloud? Allora ti servirà questo,\" dice, e posa un piccolo frasario sul tavolo.",
+ "say.cookies_jar": "Apri il barattolo. I cookie strillano – e uno dopo l'altro ci saltano dentro. Avviti bene il coperchio. Cancellati!",
+ "say.guard_reads": "Sollevi il frasario e rileggi alla guardia le sue stesse parole in lingua semplice. Il robot tace, sbatte le palpebre e dice: \"Questo … non è affatto giusto.\" Il cancello si spalanca.",
+ "say.ad_egg": "\"No, no, no!\" canta la voce zuccherosa. \"Non hai accettato i termini! Quell'uovo è nostro – c'è il nostro adesivo!\"",
+ "say.ad_gate": "Un grande schermo accanto al cancello si accende con un sorriso rosa. \"Benvenuto da Cloud! Con noi è tutto più facile. Accetta i termini e basta!\"",
+ "say.ad_vault": "\"Oh, un visitatore nel caveau!\" canta la voce zuccherosa. \"Non toccare niente. O almeno accetta prima i termini.\"",
+ "say.ad_1": "\"Accetta i termini!\" canta la voce zuccherosa. \"Ci vuole solo un secondo – leggerli ci vuole un'eternità!\"",
+ "say.ad_2": "\"Perché avere una voce tua,\" canta la voce zuccherosa, \"quando puoi affittare la nostra?\"",
+ "say.ad_3": "\"Ti ascoltiamo!\" canta la voce zuccherosa. \"Sempre. Per servirti meglio.\"",
+ "say.ad_4": "\"Il primo mese è gratis!\" canta la voce zuccherosa. \"Dopo – vedremo.\"",
+ "say.ad_5": "\"Clicca sì e basta,\" canta la voce zuccherosa. \"Sì, sì, sì. Che bravo cliente.\"",
+ "say.hint_money": "Al mercato le cose costano soldi.",
+ "say.hint_fountain": "Guarda la fontana in piazza.",
+ "say.hint_trader": "Al mercato, di': usa la moneta sul mercante.",
+ "say.hint_take_lamp": "Prendi la lampada.",
+ "say.hint_cookies": "I cookie del labirinto hanno bisogno di un posto dove stare.",
+ "say.hint_stall": "Guarda la bancarella al mercato.",
+ "say.hint_jar": "Nel labirinto, di': usa il barattolo sui cookie.",
+ "say.hint_guard": "La guardia parla solo legalese.",
+ "say.hint_tower": "I traduttori nella torre possono aiutarti.",
+ "say.hint_phrasebook": "Al cancello, di': usa il frasario sulla guardia.",
+ "say.hint_egg": "Prendi l'uovo nel caveau.",
+ "say.hint_go": "Torna a casa per la festa!"
+}

@@ -1,0 +1,248 @@
+{
+ "title": "Arrautza Ehiza Handia",
+ "names": [
+  "arrautza ehiza handia",
+  "arrautza ehiza",
+  "ahotsen arrautza",
+  "arrautzaren bila"
+ ],
+ "about": "Cloud enpresak, ahots guztiak bere zerbitzarietatik pasatzea nahi duenak, ahotsen urrezko arrautza lapurtu du. Berreskuratu ezazu!",
+ "intro": [
+  "Herriirekiko Ahotsen Jaiaren goiza da – baina ahotsen urrezko arrautza plazako oinarritik desagertu da!",
+  "Eranskailu bat besterik ez da geratu: \"Cloud-en jabetza. Eskubide guztiak erreserbatuta.\" Norbaitek arrautza berreskuratu behar du jaia hasi baino lehen – eta norbait hori zu zara."
+ ],
+ "win": [
+  "Urrezko arrautza kutxa gotorretik ateratzen duzu eta Herriirekiraino eramaten duzu. Herri osoa plazan zain dago.",
+  "Arrautza bere oinarrian jartzen duzu, distira egiten du, eta herriko ahots guztiek batera abesten dute – beren hizkuntza guztietan, eta inor ezkutuan entzuten egon gabe. Jaia has daiteke. Lortu duzu!"
+ ],
+ "room.square.name": "plaza",
+ "room.square.names": [
+  "plaza",
+  "plazara",
+  "herriireki"
+ ],
+ "room.square.description": "Herriirekiko plaza, Ahotsen Jairako apainduta. Banderak eta farolak nonahi – eta erdian oinarri huts bat.",
+ "room.market.name": "plugin azoka",
+ "room.market.names": [
+  "plugin azoka",
+  "azoka",
+  "azokara",
+  "plugin azokara"
+ ],
+ "room.market.description": "Plugin azoka. Pluginez betetako postuak: belarriak, ahoak, lanparak eta tresnatxoak, denak desmuntatu daitezkeenak.",
+ "room.tower.name": "itzultzaileen dorrea",
+ "room.tower.names": [
+  "itzultzaileen dorrea",
+  "dorrea",
+  "dorrera",
+  "itzultzaileen dorrera"
+ ],
+ "room.tower.description": "Itzultzaileen dorrea. Hemen goian, herrialde guztietako jendea mahai luzeetan eserita dago, hitzak hizkuntza batetik bestera aldatzen.",
+ "room.maze.name": "pribatutasunaren labirintoa",
+ "room.maze.names": [
+  "pribatutasunaren labirintoa",
+  "labirintoa",
+  "labirintora"
+ ],
+ "room.maze.description": "Pribatutasunaren labirintoa: hesi altuak, bidexka estuak eta norbaitek zure urrats bakoitza zenbatzen duelako sentsazioa.",
+ "room.gate.name": "Cloud-en atea",
+ "room.gate.names": [
+  "cloud en atea",
+  "atea",
+  "atera",
+  "ate handia",
+  "ate handira"
+ ],
+ "room.gate.description": "Hodei-logoa duen ate zuri erraldoi bat. Atzean, dorre distiratsu bat hodeietan desagertzen da.",
+ "room.vault.name": "kutxa gotorra",
+ "room.vault.names": [
+  "kutxa gotorra",
+  "kutxa gotorrera",
+  "altxor gela",
+  "altxor gelara"
+ ],
+ "room.vault.description": "Cloud-en kutxa gotorra: horma zuriak, zerbitzari burrunbatsuak eta mundu osoko ahotsak kaxatxoetan itxita.",
+ "room.festival.name": "jaia",
+ "room.festival.names": [
+  "jaia",
+  "jaira",
+  "etxera"
+ ],
+ "room.festival.description": "Jaia.",
+ "item.pedestal.name": "oinarria",
+ "item.pedestal.names": [
+  "oinarria",
+  "harrizko oinarria"
+ ],
+ "item.pedestal.description": "Harrizko oinarri huts bat. Eranskailu batek dio: \"Cloud-en jabetza. Eskubide guztiak erreserbatuta.\"",
+ "item.fountain.name": "iturria",
+ "item.fountain.names": [
+  "iturria",
+  "iturrian",
+  "putzua"
+ ],
+ "item.fountain.description": "Belarri handi baten itxurako iturria. Jendeak txanponak botatzen ditu zortea izateko.",
+ "item.fountain.here": "Iturri bat ari da plazaren ertzean.",
+ "item.coin.name": "txanpona",
+ "item.coin.names": [
+  "txanpona",
+  "urrezko txanpona",
+  "dirua"
+ ],
+ "item.coin.description": "Iturritik ateratako txanpon distiratsu bat.",
+ "item.coin.here": "Txanpon bat distiratzen ari da galtzada-harrien artean.",
+ "item.trader.name": "saltzailea",
+ "item.trader.names": [
+  "saltzailea",
+  "saltzaileari",
+  "plugin saltzailea",
+  "merkataria",
+  "merkatariari"
+ ],
+ "item.trader.description": "Plugin saltzailea. \"Saltzen dudan guztia irekia da,\" dio. \"Nola dabilen ikus dezakezu – eta zeuk konpondu.\"",
+ "item.trader.here": "Adabakiz betetako beroki bat duen saltzaile bat dago postu jendetsuenean.",
+ "item.stall.name": "postua",
+ "item.stall.names": [
+  "postua",
+  "trasteen postua",
+  "mahaia"
+ ],
+ "item.stall.description": "Trastez betetako postu bat, erdia beirazkoa.",
+ "item.stall.here": "Bere ondoan trastez betetako postu bat dago.",
+ "item.jar.name": "potoa",
+ "item.jar.names": [
+  "potoa",
+  "beirazko potoa",
+  "ontzia"
+ ],
+ "item.jar.description": "Gaileta-poto huts bat, tapa ondo itxita duena. Etiketak dio: \"Hustu nazazu nahi duzunean.\"",
+ "item.jar.here": "Postuaren gainean poto huts bat dago.",
+ "item.lamp.name": "lanpara",
+ "item.lamp.names": [
+  "lanpara",
+  "linterna",
+  "lanpara plugina"
+ ],
+ "item.lamp.description": "Lanpara plugin bat. Argi indartsua du – eta beste inork ez daki nora argitzen duzun.",
+ "item.lamp.here": "Mostradorearen gainean lanpara bat dago.",
+ "item.translators.name": "itzultzaileak",
+ "item.translators.names": [
+  "itzultzaileak",
+  "itzultzailea"
+ ],
+ "item.translators.description": "Herrialde guztietako boluntarioak, herriko hitzak beren hizkuntzetara itzultzen – doan, denek ulertzea nahi dutelako.",
+ "item.translators.here": "Mahai luzeetan itzultzaileak beren paperen gainean makurtuta daude.",
+ "item.phrasebook.name": "solasaldi gida",
+ "item.phrasebook.names": [
+  "solasaldi gida",
+  "gida",
+  "liburua"
+ ],
+ "item.phrasebook.description": "Lege-hizkeratik hitz arruntetara doan gida. \"Baldintzak\" esan nahi du \"zure ahotsarekin benetan egiten dutena\".",
+ "item.phrasebook.here": "Mahai gainean solasaldi gida txiki bat dago.",
+ "item.cookies.name": "cookieak",
+ "item.cookies.names": [
+  "cookieak",
+  "cookieei",
+  "gailetak",
+  "gailetei",
+  "jarraipen cookieak"
+ ],
+ "item.cookies.description": "Jarraipen cookieak! Nonahi jarraitzen dizute eta zure urrats bakoitza idazten dute.",
+ "item.cookies.here": "Cookie txikien saldo batek bidea oztopatzen du, barrezka.",
+ "item.guard.name": "zaindaria",
+ "item.guard.names": [
+  "zaindaria",
+  "zaindariari",
+  "robota",
+  "robotari"
+ ],
+ "item.guard.description": "Cloud-en zaindari robota. Esaldi luze-luzeetan bakarrik hitz egiten du, letra txiki-txikian.",
+ "item.guard.here": "Atearen aurrean zaindari robot handi bat dago.",
+ "item.egg.name": "ahotsen urrezko arrautza",
+ "item.egg.names": [
+  "ahotsen urrezko arrautza",
+  "urrezko arrautza",
+  "arrautza"
+ ],
+ "item.egg.description": "Ahotsen urrezko arrautza – beltza eta urrezkoa, soinu-uhin gorri batekin eta lau letrarekin: O, V, O, S. Denena da.",
+ "item.egg.here": "Beira baten atzean, kuxin baten gainean, ahotsen urrezko arrautza dago!",
+ "exit.square.market.names": [
+  "ezkerrera"
+ ],
+ "exit.square.market.here": "Ezkerrean plugin azoka dago.",
+ "exit.square.tower.names": [
+  "gora",
+  "eskailera"
+ ],
+ "exit.square.tower.here": "Kiribil-eskailera batean gora itzultzaileen dorrea dago.",
+ "exit.square.maze.names": [
+  "hesiak"
+ ],
+ "exit.square.maze.here": "Plazaren atzean pribatutasunaren labirintoko hesiak hasten dira.",
+ "exit.market.square.names": [
+  "atzera"
+ ],
+ "exit.market.square.here": "Plazara itzultzeko bidea.",
+ "exit.tower.square.names": [
+  "atzera",
+  "behera"
+ ],
+ "exit.tower.square.here": "Eskailerak plazara jaisten zaitu berriro.",
+ "exit.maze.square.names": [
+  "atzera"
+ ],
+ "exit.maze.square.here": "Plazara itzultzeko bidea.",
+ "exit.maze.gate.names": [
+  "kanpora",
+  "aurrera"
+ ],
+ "exit.maze.gate.here": "Hesien atzean ate zuri erraldoi bat ikusten duzu.",
+ "exit.gate.maze.names": [
+  "atzera"
+ ],
+ "exit.gate.maze.here": "Labirintora itzultzeko bidea.",
+ "exit.gate.vault.names": [
+  "barrura"
+ ],
+ "exit.gate.vault.here": "Ateak Cloud-en kutxa gotorrera eramaten du.",
+ "exit.vault.gate.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.vault.gate.here": "Atera itzultzeko bidea.",
+ "exit.vault.festival.names": [
+  "etxera"
+ ],
+ "exit.vault.festival.here": "Etxerako bidea, Herriirekira eta jaira.",
+ "say.maze_dark": "Hesien artean ilun-ilun dago. Argirik gabe ez zara labirintoan sartuko.",
+ "say.cookies_block": "Cookieak zure hanken inguruan dabiltza barrezka. \"Zure esperientzia hobetzeko bakarrik gaude hemen!\" Ezin zara pasatu.",
+ "say.guard_blocks": "\"Geldi,\" dio zaindariak. \"Esaldi hau irakurtzean onartzen duzu laurehun eta hamabigarren azpiatalak, bederatzigarren paragrafoak …\" Eta jarraitzen du eta jarraitzen du. Ez duzu hitz bat ere ulertzen.",
+ "say.need_egg": "Arrautzarik gabe ez! Herri osoa haren zain dago.",
+ "say.fountain_look": "Iturrira begiratzen duzu. Harri koskorren artean txanpon distiratsu bat dago – norbaiten zortea, beste bati pasatzeko zain.",
+ "say.trader_lamp": "Saltzaileak txanpona hozkatu eta irribarre egiten du. \"Prezio zuzena!\" Lanpara bat jartzen du mostradorean. \"Kode irekia – nola argitzen duen ikus dezakezu.\"",
+ "say.stall_look": "Postuko trasteen artean poto huts bat dago, tapa ondo itxita duela.",
+ "say.translators_look": "Itzultzaile batek begiak altxatu eta irribarre egiten du. \"Cloud-era zoaz? Orduan hau beharko duzu,\" dio, eta solasaldi gida txiki bat uzten du mahai gainean.",
+ "say.cookies_jar": "Potoa irekitzen duzu. Cookieek garrasi egiten dute – eta banan-banan barrura salto egiten dute. Tapa ondo estutzen duzu. Ezabatuta!",
+ "say.guard_reads": "Solasaldi gida altxatu eta zaindariari bere hitzak hizkera errazean irakurtzen dizkiozu. Robota isildu, begiak kliskatu eta esaten du: \"Hori … ez da batere bidezkoa.\" Atea zabaltzen da.",
+ "say.ad_egg": "\"Ez, ez, ez!\" abesten du ahots gozo-gozoak. \"Ez dituzu baldintzak onartu! Arrautza hori gurea da – gure eranskailua du!\"",
+ "say.ad_gate": "Atearen ondoko pantaila handi bat arrosa koloreko irribarre batekin pizten da. \"Ongi etorri Cloud-era! Gurekin dena da errazagoa. Onartu baldintzak, besterik ez!\"",
+ "say.ad_vault": "\"Ai, bisitari bat kutxa gotorrean!\" abesten du ahots gozo-gozoak. \"Ez ukitu ezer. Edo gutxienez onartu baldintzak lehenago.\"",
+ "say.ad_1": "\"Onartu baldintzak!\" abesten du ahots gozo-gozoak. \"Segundo bat besterik ez da – irakurtzeak betiko irauten du!\"",
+ "say.ad_2": "\"Zertarako zure ahots propioa,\" abesten du ahots gozo-gozoak, \"gurea alokatu dezakezunean?\"",
+ "say.ad_3": "\"Entzuten ari gara!\" abesten du ahots gozo-gozoak. \"Beti. Zu hobeto zerbitzatzeko.\"",
+ "say.ad_4": "\"Lehen hilabetea doan!\" abesten du ahots gozo-gozoak. \"Gero – ikusiko dugu.\"",
+ "say.ad_5": "\"Sakatu bai, besterik ez,\" abesten du ahots gozo-gozoak. \"Bai, bai, bai. Bezero ona zara gero.\"",
+ "say.hint_money": "Azokan gauzek dirua balio dute.",
+ "say.hint_fountain": "Begiratu plazako iturria.",
+ "say.hint_trader": "Azokan, esan: erabili txanpona saltzaileari.",
+ "say.hint_take_lamp": "Hartu lanpara.",
+ "say.hint_cookies": "Labirintoko cookieek nonbait egon behar dute.",
+ "say.hint_stall": "Begiratu azokako postua.",
+ "say.hint_jar": "Labirintoan, esan: erabili potoa cookieei.",
+ "say.hint_guard": "Zaindariak lege-hizkera bakarrik hitz egiten du.",
+ "say.hint_tower": "Dorreko itzultzaileek lagun zaitzakete.",
+ "say.hint_phrasebook": "Atean, esan: erabili gida zaindariari.",
+ "say.hint_egg": "Hartu arrautza kutxa gotorrean.",
+ "say.hint_go": "Joan etxera, jaira!"
+}

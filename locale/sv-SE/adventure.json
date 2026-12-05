@@ -1,0 +1,245 @@
+{
+ "title": "Äggjakten",
+ "names": [
+  "äggjakten",
+  "den stora äggjakten",
+  "röstägget",
+  "jakten på ägget"
+ ],
+ "about": "Det gyllene röstägget har stulits av Cloud, ett företag som vill att alla röster ska gå genom deras servrar. Hämta tillbaka det!",
+ "intro": [
+  "Det är morgonen före röstfesten i Öppenby – men det gyllene röstägget är borta från sin sockel på torget!",
+  "Bara en klisterlapp finns kvar: \"Tillhör Cloud. Alla rättigheter förbehållna.\" Någon måste hämta tillbaka ägget innan festen börjar – och den någon är du."
+ ],
+ "win": [
+  "Du bär det gyllene röstägget ut ur valvet och hela vägen hem till Öppenby. Hela staden väntar på torget.",
+  "Du ställer ägget på sockeln, det lyser, och alla stadens röster sjunger på en gång – på alla sina språk, och utan att någon lyssnar. Festen kan börja. Du klarade det!"
+ ],
+ "room.square.name": "torget",
+ "room.square.names": [
+  "torget",
+  "stadens torg",
+  "öppenby"
+ ],
+ "room.square.description": "Öppenbys torg, pyntat för röstfesten. Flaggor och lyktor överallt – och en tom sockel i mitten.",
+ "room.market.name": "pluginmarknaden",
+ "room.market.names": [
+  "pluginmarknaden",
+  "marknaden"
+ ],
+ "room.market.description": "Pluginmarknaden. Stånd fulla av plugins: öron, munnar, lampor och små prylar, som alla får plockas isär.",
+ "room.tower.name": "översättarnas torn",
+ "room.tower.names": [
+  "översättarnas torn",
+  "tornet"
+ ],
+ "room.tower.description": "Översättarnas torn. Här uppe sitter folk från alla länder vid långa bord och gör om ord från ett språk till ett annat.",
+ "room.maze.name": "integritetslabyrinten",
+ "room.maze.names": [
+  "integritetslabyrinten",
+  "labyrinten",
+  "häckarna"
+ ],
+ "room.maze.description": "Integritetslabyrinten: höga häckar, smala stigar och en känsla av att någon räknar varje steg du tar.",
+ "room.gate.name": "Clouds port",
+ "room.gate.names": [
+  "clouds port",
+  "porten",
+  "cloud porten"
+ ],
+ "room.gate.description": "En jättestor vit port med en molnlogga. Bakom den försvinner ett blankt torn upp i molnen.",
+ "room.vault.name": "valvet",
+ "room.vault.names": [
+  "valvet",
+  "skattkammaren",
+  "kassavalvet"
+ ],
+ "room.vault.description": "Clouds valv: vita väggar, surrande servrar och röster från hela världen inlåsta i små lådor.",
+ "room.festival.name": "festen",
+ "room.festival.names": [
+  "festen",
+  "hem"
+ ],
+ "room.festival.description": "Festen.",
+ "item.pedestal.name": "sockeln",
+ "item.pedestal.names": [
+  "sockeln",
+  "piedestalen"
+ ],
+ "item.pedestal.description": "En tom stensockel. En klisterlapp säger: \"Tillhör Cloud. Alla rättigheter förbehållna.\"",
+ "item.fountain.name": "fontänen",
+ "item.fountain.names": [
+  "fontänen",
+  "brunnen"
+ ],
+ "item.fountain.description": "En fontän formad som ett stort öra. Folk kastar mynt i den för att få tur.",
+ "item.fountain.here": "En fontän plaskar vid kanten av torget.",
+ "item.coin.name": "myntet",
+ "item.coin.names": [
+  "myntet",
+  "guldmyntet",
+  "pengarna"
+ ],
+ "item.coin.description": "Ett blankt mynt från fontänen.",
+ "item.coin.here": "Ett mynt glimmar mellan kullerstenarna.",
+ "item.trader.name": "knallen",
+ "item.trader.names": [
+  "knallen",
+  "pluginknallen",
+  "försäljaren"
+ ],
+ "item.trader.description": "Pluginknallen. \"Allt jag säljer är öppet,\" säger han. \"Du kan se hur det fungerar – och laga det själv.\"",
+ "item.trader.here": "En knalle i en lapprock står vid det mest välbesökta ståndet.",
+ "item.stall.name": "ståndet",
+ "item.stall.names": [
+  "ståndet",
+  "skräpståndet",
+  "bordet"
+ ],
+ "item.stall.description": "Ett stånd fullt av krimskrams, hälften av det gjort av glas.",
+ "item.stall.here": "Bredvid honom står ett stånd fullt av krimskrams.",
+ "item.jar.name": "burken",
+ "item.jar.names": [
+  "burken",
+  "glasburken",
+  "glaset"
+ ],
+ "item.jar.description": "En tom kakburk med tätt lock. På etiketten står det: \"Töm mig när du vill.\"",
+ "item.jar.here": "En tom burk står på ståndet.",
+ "item.lamp.name": "lampan",
+ "item.lamp.names": [
+  "lampan",
+  "lyktan",
+  "lamppluginet"
+ ],
+ "item.lamp.description": "Ett lampplugin. Ljuset är klart – och ingen annan får veta vart du lyser.",
+ "item.lamp.here": "En lampa ligger på disken.",
+ "item.translators.name": "översättarna",
+ "item.translators.names": [
+  "översättarna",
+  "översättaren"
+ ],
+ "item.translators.description": "Frivilliga från alla länder som översätter stadens ord till sina egna språk – gratis, för att de vill att alla ska förstå.",
+ "item.translators.here": "Översättare sitter böjda över sina papper vid de långa borden.",
+ "item.phrasebook.name": "parlören",
+ "item.phrasebook.names": [
+  "parlören",
+  "boken",
+  "ordboken"
+ ],
+ "item.phrasebook.description": "En parlör från juridiska till vanliga ord. \"Villkor och bestämmelser\" betyder \"vad de egentligen gör med din röst\".",
+ "item.phrasebook.here": "En liten parlör ligger på bordet.",
+ "item.cookies.name": "kakorna",
+ "item.cookies.names": [
+  "kakorna",
+  "cookies",
+  "spårningskakorna"
+ ],
+ "item.cookies.description": "Spårningskakor! De följer efter dig överallt och skriver upp varje steg du tar.",
+ "item.cookies.here": "En svärm av små kakor spärrar stigen och fnissar.",
+ "item.guard.name": "vakten",
+ "item.guard.names": [
+  "vakten",
+  "roboten",
+  "vaktroboten"
+ ],
+ "item.guard.description": "Clouds vaktrobot. Den talar bara i långa, långa meningar med pytteliten text.",
+ "item.guard.here": "En stor vaktrobot står framför porten.",
+ "item.egg.name": "det gyllene röstägget",
+ "item.egg.names": [
+  "det gyllene röstägget",
+  "röstägget",
+  "ägget",
+  "guldägget"
+ ],
+ "item.egg.description": "Det gyllene röstägget – svart och guld, med en röd ljudvåg och fyra bokstäver: O, V, O, S. Det tillhör alla.",
+ "item.egg.here": "På en kudde bakom glas ligger det gyllene röstägget!",
+ "exit.square.market.names": [
+  "marknaden",
+  "till vänster"
+ ],
+ "exit.square.market.here": "Till vänster ligger pluginmarknaden.",
+ "exit.square.tower.names": [
+  "tornet",
+  "upp"
+ ],
+ "exit.square.tower.here": "Uppför en slingrande trappa står översättarnas torn.",
+ "exit.square.maze.names": [
+  "labyrinten",
+  "häckarna"
+ ],
+ "exit.square.maze.here": "Bakom torget börjar integritetslabyrintens häckar.",
+ "exit.market.square.names": [
+  "tillbaka",
+  "torget"
+ ],
+ "exit.market.square.here": "Vägen tillbaka till torget.",
+ "exit.tower.square.names": [
+  "tillbaka",
+  "ner",
+  "torget"
+ ],
+ "exit.tower.square.here": "Trappan leder tillbaka ner till torget.",
+ "exit.maze.square.names": [
+  "tillbaka",
+  "torget"
+ ],
+ "exit.maze.square.here": "Vägen tillbaka till torget.",
+ "exit.maze.gate.names": [
+  "porten",
+  "ut",
+  "vidare"
+ ],
+ "exit.maze.gate.here": "Bakom häckarna ser du en jättestor vit port.",
+ "exit.gate.maze.names": [
+  "tillbaka",
+  "labyrinten"
+ ],
+ "exit.gate.maze.here": "Vägen tillbaka in i labyrinten.",
+ "exit.gate.vault.names": [
+  "in",
+  "valvet"
+ ],
+ "exit.gate.vault.here": "Porten leder in till Clouds valv.",
+ "exit.vault.gate.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.vault.gate.here": "Vägen tillbaka ut till porten.",
+ "exit.vault.festival.names": [
+  "hem",
+  "festen",
+  "öppenby"
+ ],
+ "exit.vault.festival.here": "Vägen hem till Öppenby och festen.",
+ "say.maze_dark": "Det är kolsvart mellan häckarna. Du går inte in i labyrinten utan ljus.",
+ "say.cookies_block": "Kakorna svärmar runt dina ben och fnissar. \"Vi är bara här för att förbättra din upplevelse!\" Du kommer inte förbi dem.",
+ "say.guard_blocks": "\"Halt,\" säger vakten. \"Genom att läsa denna mening godkänner du att underavsnitt fyrahundratolv, stycke nio …\" Den fortsätter och fortsätter. Du förstår inte ett ord.",
+ "say.need_egg": "Inte utan ägget! Hela staden väntar på det.",
+ "say.fountain_look": "Du tittar ner i fontänen. Bland småstenarna ligger ett blankt mynt – någons tur som väntar på att skickas vidare.",
+ "say.trader_lamp": "Knallen biter i myntet och flinar. \"Ett rättvist pris!\" Han lägger en lampa på disken. \"Öppen källkod – du kan se hur den lyser.\"",
+ "say.stall_look": "Bland allt krimskrams på ståndet står en tom burk med tätt lock.",
+ "say.translators_look": "En översättare tittar upp och ler. \"Ska du till Cloud? Då behöver du den här,\" säger hon och lägger en liten parlör på bordet.",
+ "say.cookies_jar": "Du öppnar burken. Kakorna skriker – och en efter en hoppar de ner i den. Du skruvar på locket ordentligt. Rensat!",
+ "say.guard_reads": "Du håller upp parlören och läser vaktens ord tillbaka för den på vanlig svenska. Roboten tystnar, blinkar och säger: \"Det … är ju inte alls rättvist.\" Porten svänger upp.",
+ "say.ad_egg": "\"Nej, nej, nej!\" sjunger den sockersöta rösten. \"Du har inte godkänt villkoren! Det ägget är vårt – vi har en klisterlapp!\"",
+ "say.ad_gate": "En stor skärm vid porten lyser upp med ett rosa leende. \"Välkommen till Cloud! Allt är enklare hos oss. Godkänn bara villkoren!\"",
+ "say.ad_vault": "\"Åh, en gäst i valvet!\" sjunger den sockersöta rösten. \"Rör ingenting. Eller godkänn i alla fall villkoren först.\"",
+ "say.ad_1": "\"Godkänn villkoren!\" sjunger den sockersöta rösten. \"Det tar bara en sekund – att läsa dem tar en evighet!\"",
+ "say.ad_2": "\"Varför ha en egen röst,\" sjunger den sockersöta rösten, \"när du kan hyra vår?\"",
+ "say.ad_3": "\"Vi lyssnar!\" sjunger den sockersöta rösten. \"Alltid. För att kunna tjäna dig bättre.\"",
+ "say.ad_4": "\"Gratis första månaden!\" sjunger den sockersöta rösten. \"Sedan – det får vi se.\"",
+ "say.ad_5": "\"Klicka bara ja,\" sjunger den sockersöta rösten. \"Ja, ja, ja. Vilken duktig kund.\"",
+ "say.hint_money": "Saker kostar pengar på marknaden.",
+ "say.hint_fountain": "Titta på fontänen på torget.",
+ "say.hint_trader": "På marknaden, säg: använd myntet på knallen.",
+ "say.hint_take_lamp": "Ta lampan.",
+ "say.hint_cookies": "Kakorna i labyrinten behöver någonstans att ta vägen.",
+ "say.hint_stall": "Titta på ståndet på marknaden.",
+ "say.hint_jar": "I labyrinten, säg: använd burken på kakorna.",
+ "say.hint_guard": "Vakten talar bara juridiska.",
+ "say.hint_tower": "Översättarna i tornet kan hjälpa till.",
+ "say.hint_phrasebook": "Vid porten, säg: använd parlören på vakten.",
+ "say.hint_egg": "Ta ägget i valvet.",
+ "say.hint_go": "Gå hem till festen!"
+}

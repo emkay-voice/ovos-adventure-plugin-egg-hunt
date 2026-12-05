@@ -1,0 +1,268 @@
+{
+ "title": "La Gran Búsqueda del Huevo",
+ "names": [
+  "la gran búsqueda del huevo",
+  "la búsqueda del huevo",
+  "búsqueda del huevo",
+  "el huevo de las voces"
+ ],
+ "about": "Cloud, una empresa que quiere que todas las voces pasen por sus servidores, ha robado el huevo de oro de las voces. ¡Recupéralo!",
+ "intro": [
+  "Es la mañana de la Fiesta de las Voces en Villabierta – ¡pero el huevo de oro de las voces ha desaparecido de su pedestal en la plaza!",
+  "Solo queda una pegatina: \"Propiedad de Cloud. Todos los derechos reservados.\" Alguien tiene que recuperar el huevo antes de que empiece la fiesta – y ese alguien eres tú."
+ ],
+ "win": [
+  "Sacas el huevo de oro de la cámara acorazada y lo llevas hasta Villabierta. Toda la ciudad espera en la plaza.",
+  "Pones el huevo en su pedestal, brilla, y todas las voces de la ciudad cantan a la vez – en todos sus idiomas, y sin que nadie escuche a escondidas. Ya puede empezar la fiesta. ¡Lo has conseguido!"
+ ],
+ "room.square.name": "la plaza",
+ "room.square.names": [
+  "plaza",
+  "la plaza",
+  "plaza mayor",
+  "villabierta"
+ ],
+ "room.square.description": "La plaza de Villabierta, adornada para la Fiesta de las Voces. Banderines y farolillos por todas partes – y en el centro un pedestal vacío.",
+ "room.market.name": "el mercado de plugins",
+ "room.market.names": [
+  "mercado de plugins",
+  "mercado",
+  "el mercado"
+ ],
+ "room.market.description": "El mercado de plugins. Puestos llenos de plugins: orejas, bocas, lámparas y cachivaches, que se pueden desmontar todos.",
+ "room.tower.name": "la torre de los traductores",
+ "room.tower.names": [
+  "torre de los traductores",
+  "torre",
+  "la torre"
+ ],
+ "room.tower.description": "La torre de los traductores. Aquí arriba, gente de todos los países sentada en mesas largas convierte palabras de un idioma en otro.",
+ "room.maze.name": "el laberinto de la privacidad",
+ "room.maze.names": [
+  "laberinto de la privacidad",
+  "laberinto",
+  "el laberinto"
+ ],
+ "room.maze.description": "El laberinto de la privacidad: setos altos, senderos estrechos y la sensación de que alguien cuenta cada paso que das.",
+ "room.gate.name": "la puerta de Cloud",
+ "room.gate.names": [
+  "puerta de cloud",
+  "puerta",
+  "la puerta",
+  "portón",
+  "el portón"
+ ],
+ "room.gate.description": "Una enorme puerta blanca con el logo de una nube. Detrás, una torre reluciente desaparece entre las nubes.",
+ "room.vault.name": "la cámara acorazada",
+ "room.vault.names": [
+  "cámara acorazada",
+  "la cámara acorazada",
+  "cámara",
+  "la cámara",
+  "sala del tesoro"
+ ],
+ "room.vault.description": "La cámara acorazada de Cloud: paredes blancas, servidores que zumban y voces de todo el mundo encerradas en cajitas.",
+ "room.festival.name": "la fiesta",
+ "room.festival.names": [
+  "fiesta",
+  "la fiesta",
+  "casa"
+ ],
+ "room.festival.description": "La fiesta.",
+ "item.pedestal.name": "el pedestal",
+ "item.pedestal.names": [
+  "pedestal",
+  "el pedestal"
+ ],
+ "item.pedestal.description": "Un pedestal de piedra vacío. Una pegatina dice: \"Propiedad de Cloud. Todos los derechos reservados.\"",
+ "item.fountain.name": "la fuente",
+ "item.fountain.names": [
+  "fuente",
+  "la fuente",
+  "pozo",
+  "el pozo"
+ ],
+ "item.fountain.description": "Una fuente con forma de oreja grande. La gente echa monedas para tener suerte.",
+ "item.fountain.here": "Una fuente salpica en el borde de la plaza.",
+ "item.coin.name": "la moneda",
+ "item.coin.names": [
+  "moneda",
+  "la moneda",
+  "moneda de oro",
+  "dinero"
+ ],
+ "item.coin.description": "Una moneda reluciente sacada de la fuente.",
+ "item.coin.here": "Una moneda brilla entre los adoquines.",
+ "item.trader.name": "el mercader",
+ "item.trader.names": [
+  "mercader",
+  "el mercader",
+  "mercader de plugins",
+  "vendedor",
+  "el vendedor"
+ ],
+ "item.trader.description": "El mercader de plugins. \"Todo lo que vendo es abierto\", dice. \"Puedes ver cómo funciona – y arreglarlo tú mismo.\"",
+ "item.trader.here": "Un mercader con un abrigo de remiendos atiende el puesto más concurrido.",
+ "item.stall.name": "el puesto",
+ "item.stall.names": [
+  "puesto",
+  "el puesto",
+  "puesto de cachivaches",
+  "mesa",
+  "la mesa"
+ ],
+ "item.stall.description": "Un puesto lleno de cachivaches, la mitad de cristal.",
+ "item.stall.here": "A su lado hay un puesto lleno de cachivaches.",
+ "item.jar.name": "el tarro",
+ "item.jar.names": [
+  "tarro",
+  "el tarro",
+  "tarro de cristal",
+  "bote",
+  "el bote"
+ ],
+ "item.jar.description": "Un tarro de galletas vacío con una tapa bien cerrada. La etiqueta dice: \"Vacíame cuando quieras.\"",
+ "item.jar.here": "Sobre el puesto hay un tarro vacío.",
+ "item.lamp.name": "la lámpara",
+ "item.lamp.names": [
+  "lámpara",
+  "la lámpara",
+  "farol",
+  "el farol",
+  "plugin lámpara"
+ ],
+ "item.lamp.description": "Un plugin lámpara. Su luz es intensa – y nadie más se entera de adónde la diriges.",
+ "item.lamp.here": "Sobre el mostrador hay una lámpara.",
+ "item.translators.name": "los traductores",
+ "item.translators.names": [
+  "traductores",
+  "los traductores",
+  "traductora",
+  "la traductora",
+  "traductor",
+  "el traductor"
+ ],
+ "item.translators.description": "Voluntarios de todos los países que traducen las palabras de la ciudad a sus propios idiomas – gratis, porque quieren que todo el mundo entienda.",
+ "item.translators.here": "En las mesas largas, los traductores se inclinan sobre sus papeles.",
+ "item.phrasebook.name": "la guía de conversación",
+ "item.phrasebook.names": [
+  "guía de conversación",
+  "la guía de conversación",
+  "guía",
+  "la guía",
+  "libro",
+  "el libro"
+ ],
+ "item.phrasebook.description": "Una guía del lenguaje jurídico a palabras normales. \"Términos y condiciones\" quiere decir \"lo que de verdad hacen con tu voz\".",
+ "item.phrasebook.here": "Sobre la mesa hay una pequeña guía de conversación.",
+ "item.cookies.name": "las cookies",
+ "item.cookies.names": [
+  "cookies",
+  "las cookies",
+  "galletas",
+  "las galletas",
+  "cookies de rastreo"
+ ],
+ "item.cookies.description": "¡Cookies de rastreo! Te siguen a todas partes y apuntan cada paso que das.",
+ "item.cookies.here": "Un enjambre de cookies diminutas bloquea el camino entre risitas.",
+ "item.guard.name": "el guardia",
+ "item.guard.names": [
+  "guardia",
+  "el guardia",
+  "robot",
+  "el robot",
+  "robot guardián"
+ ],
+ "item.guard.description": "El robot guardián de Cloud. Solo habla con frases larguísimas en letra pequeñísima.",
+ "item.guard.here": "Delante de la puerta hay un gran robot guardián.",
+ "item.egg.name": "el huevo de oro de las voces",
+ "item.egg.names": [
+  "huevo de oro de las voces",
+  "el huevo de oro de las voces",
+  "huevo de las voces",
+  "huevo",
+  "el huevo",
+  "huevo de oro",
+  "el huevo de oro"
+ ],
+ "item.egg.description": "El huevo de oro de las voces – negro y dorado, con una onda de sonido roja y cuatro letras: O, V, O, S. Es de todos.",
+ "item.egg.here": "¡Sobre un cojín detrás de un cristal está el huevo de oro de las voces!",
+ "exit.square.market.names": [
+  "a la izquierda"
+ ],
+ "exit.square.market.here": "A la izquierda está el mercado de plugins.",
+ "exit.square.tower.names": [
+  "arriba",
+  "la escalera"
+ ],
+ "exit.square.tower.here": "Subiendo una escalera de caracol está la torre de los traductores.",
+ "exit.square.maze.names": [
+  "los setos"
+ ],
+ "exit.square.maze.here": "Detrás de la plaza empiezan los setos del laberinto de la privacidad.",
+ "exit.market.square.names": [
+  "atrás"
+ ],
+ "exit.market.square.here": "El camino de vuelta a la plaza.",
+ "exit.tower.square.names": [
+  "atrás",
+  "abajo"
+ ],
+ "exit.tower.square.here": "La escalera baja de vuelta a la plaza.",
+ "exit.maze.square.names": [
+  "atrás"
+ ],
+ "exit.maze.square.here": "El camino de vuelta a la plaza.",
+ "exit.maze.gate.names": [
+  "fuera",
+  "adelante"
+ ],
+ "exit.maze.gate.here": "Detrás de los setos ves una enorme puerta blanca.",
+ "exit.gate.maze.names": [
+  "atrás"
+ ],
+ "exit.gate.maze.here": "El camino de vuelta al laberinto.",
+ "exit.gate.vault.names": [
+  "dentro"
+ ],
+ "exit.gate.vault.here": "La puerta lleva a la cámara acorazada de Cloud.",
+ "exit.vault.gate.names": [
+  "atrás",
+  "fuera"
+ ],
+ "exit.vault.gate.here": "El camino de vuelta hasta la puerta.",
+ "exit.vault.festival.names": [
+  "a casa"
+ ],
+ "exit.vault.festival.here": "El camino a casa, a Villabierta y la fiesta.",
+ "say.maze_dark": "Entre los setos está oscuro como boca de lobo. Sin luz no entras en el laberinto.",
+ "say.cookies_block": "Las cookies revolotean alrededor de tus piernas entre risitas. \"¡Solo estamos aquí para mejorar tu experiencia!\" No puedes pasar.",
+ "say.guard_blocks": "\"Alto\", dice el guardia. \"Al leer esta frase aceptas que el subapartado cuatrocientos doce, párrafo nueve …\" Y sigue y sigue. No entiendes ni una palabra.",
+ "say.need_egg": "¡Sin el huevo, no! Toda la ciudad lo está esperando.",
+ "say.fountain_look": "Miras dentro de la fuente. Entre los guijarros hay una moneda reluciente – la suerte de alguien, esperando a que la pasen a otro.",
+ "say.trader_lamp": "El mercader muerde la moneda y sonríe. \"¡Un precio justo!\" Pone una lámpara sobre el mostrador. \"Código abierto – puedes ver cómo alumbra.\"",
+ "say.stall_look": "Entre todos los cachivaches del puesto hay un tarro vacío con una tapa bien cerrada.",
+ "say.translators_look": "Una traductora levanta la vista y sonríe. \"¿Vas a Cloud? Entonces te hará falta esto\", dice, y deja una pequeña guía de conversación sobre la mesa.",
+ "say.cookies_jar": "Abres el tarro. Las cookies chillan – y una a una se meten dentro. Enroscas bien la tapa. ¡Borradas!",
+ "say.guard_reads": "Levantas la guía de conversación y le lees al guardia sus propias palabras en lenguaje sencillo. El robot se calla, parpadea y dice: \"Esto … no es nada justo.\" La puerta se abre.",
+ "say.ad_egg": "\"¡No, no, no!\", canta la voz empalagosa. \"¡No has aceptado los términos! Ese huevo es nuestro – ¡tiene nuestra pegatina!\"",
+ "say.ad_gate": "Una gran pantalla junto a la puerta se enciende con una sonrisa rosa. \"¡Bienvenido a Cloud! Con nosotros todo es más fácil. ¡Solo acepta los términos!\"",
+ "say.ad_vault": "\"¡Oh, una visita en la cámara!\", canta la voz empalagosa. \"No toques nada. O al menos acepta primero los términos.\"",
+ "say.ad_1": "\"¡Acepta los términos!\", canta la voz empalagosa. \"Solo tardas un segundo – ¡leerlos lleva una eternidad!\"",
+ "say.ad_2": "\"¿Para qué tener tu propia voz\", canta la voz empalagosa, \"si puedes alquilar la nuestra?\"",
+ "say.ad_3": "\"¡Te escuchamos!\", canta la voz empalagosa. \"Siempre. Para servirte mejor.\"",
+ "say.ad_4": "\"¡El primer mes gratis!\", canta la voz empalagosa. \"Después – ya veremos.\"",
+ "say.ad_5": "\"Tú solo pulsa sí\", canta la voz empalagosa. \"Sí, sí, sí. Qué buen cliente.\"",
+ "say.hint_money": "En el mercado las cosas cuestan dinero.",
+ "say.hint_fountain": "Mira la fuente de la plaza.",
+ "say.hint_trader": "En el mercado, di: usa la moneda en el mercader.",
+ "say.hint_take_lamp": "Coge la lámpara.",
+ "say.hint_cookies": "Las cookies del laberinto necesitan un sitio donde estar.",
+ "say.hint_stall": "Mira el puesto del mercado.",
+ "say.hint_jar": "En el laberinto, di: usa el tarro en las cookies.",
+ "say.hint_guard": "El guardia solo habla lenguaje jurídico.",
+ "say.hint_tower": "Los traductores de la torre pueden ayudarte.",
+ "say.hint_phrasebook": "En la puerta, di: usa la guía en el guardia.",
+ "say.hint_egg": "Coge el huevo en la cámara acorazada.",
+ "say.hint_go": "¡Vuelve a casa, a la fiesta!"
+}

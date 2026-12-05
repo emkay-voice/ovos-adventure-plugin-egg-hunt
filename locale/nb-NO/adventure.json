@@ -1,0 +1,246 @@
+{
+ "title": "Eggjakten",
+ "names": [
+  "eggjakten",
+  "den store eggjakten",
+  "stemmeegget",
+  "jakten på egget"
+ ],
+ "about": "Det gylne stemmeegget er stjålet av Cloud, et firma som vil at alle stemmer skal gå gjennom serverne deres. Hent det tilbake!",
+ "intro": [
+  "Det er morgenen før stemmefesten i Åpenby – men det gylne stemmeegget er borte fra sokkelen sin på torget!",
+  "Bare et klistremerke er igjen: \"Tilhører Cloud. Alle rettigheter forbeholdt.\" Noen må hente egget tilbake før festen begynner – og den noen er deg."
+ ],
+ "win": [
+  "Du bærer det gylne stemmeegget ut av hvelvet og hele veien hjem til Åpenby. Hele byen venter på torget.",
+  "Du setter egget på sokkelen, det gløder, og alle byens stemmer synger på én gang – på alle språkene sine, og uten at noen lytter med. Festen kan begynne. Du klarte det!"
+ ],
+ "room.square.name": "torget",
+ "room.square.names": [
+  "torget",
+  "byens torg",
+  "åpenby"
+ ],
+ "room.square.description": "Åpenbys torg, pyntet til stemmefesten. Flagg og lykter overalt – og en tom sokkel i midten.",
+ "room.market.name": "plugin-markedet",
+ "room.market.names": [
+  "plugin markedet",
+  "markedet"
+ ],
+ "room.market.description": "Plugin-markedet. Boder fulle av plugins: ører, munner, lamper og små dingser, som alle kan skrus fra hverandre.",
+ "room.tower.name": "oversetternes tårn",
+ "room.tower.names": [
+  "oversetternes tårn",
+  "tårnet"
+ ],
+ "room.tower.description": "Oversetternes tårn. Her oppe sitter folk fra alle land ved lange bord og gjør ord fra ett språk om til et annet.",
+ "room.maze.name": "personvernlabyrinten",
+ "room.maze.names": [
+  "personvernlabyrinten",
+  "labyrinten",
+  "hekkene"
+ ],
+ "room.maze.description": "Personvernlabyrinten: høye hekker, smale stier og en følelse av at noen teller hvert skritt du tar.",
+ "room.gate.name": "Clouds port",
+ "room.gate.names": [
+  "clouds port",
+  "porten",
+  "cloud porten"
+ ],
+ "room.gate.description": "En kjempestor hvit port med en skylogo. Bak den forsvinner et skinnende tårn opp i skyene.",
+ "room.vault.name": "hvelvet",
+ "room.vault.names": [
+  "hvelvet",
+  "skattkammeret",
+  "boksen"
+ ],
+ "room.vault.description": "Clouds hvelv: hvite vegger, summende servere og stemmer fra hele verden låst inne i små bokser.",
+ "room.festival.name": "festen",
+ "room.festival.names": [
+  "festen",
+  "hjem"
+ ],
+ "room.festival.description": "Festen.",
+ "item.pedestal.name": "sokkelen",
+ "item.pedestal.names": [
+  "sokkelen",
+  "pidestallen"
+ ],
+ "item.pedestal.description": "En tom steinsokkel. Et klistremerke sier: \"Tilhører Cloud. Alle rettigheter forbeholdt.\"",
+ "item.fountain.name": "fontenen",
+ "item.fountain.names": [
+  "fontenen",
+  "brønnen"
+ ],
+ "item.fountain.description": "En fontene formet som et stort øre. Folk kaster mynter i den for å få hell.",
+ "item.fountain.here": "En fontene plasker i kanten av torget.",
+ "item.coin.name": "mynten",
+ "item.coin.names": [
+  "mynten",
+  "gullmynten",
+  "pengene"
+ ],
+ "item.coin.description": "En skinnende mynt fra fontenen.",
+ "item.coin.here": "En mynt glimter mellom brosteinene.",
+ "item.trader.name": "kremmeren",
+ "item.trader.names": [
+  "kremmeren",
+  "plugin kremmeren",
+  "selgeren"
+ ],
+ "item.trader.description": "Plugin-kremmeren. \"Alt jeg selger, er åpent,\" sier han. \"Du kan se hvordan det virker – og reparere det selv.\"",
+ "item.trader.here": "En kremmer i en lappefrakk står ved den travleste boden.",
+ "item.stall.name": "boden",
+ "item.stall.names": [
+  "boden",
+  "skrapboden",
+  "bordet"
+ ],
+ "item.stall.description": "En bod full av ditt og datt, halvparten laget av glass.",
+ "item.stall.here": "Ved siden av ham står en bod full av ditt og datt.",
+ "item.jar.name": "krukken",
+ "item.jar.names": [
+  "krukken",
+  "glasskrukken",
+  "glasset"
+ ],
+ "item.jar.description": "En tom kakekrukke med tett lokk. På etiketten står det: \"Tøm meg når du vil.\"",
+ "item.jar.here": "En tom krukke står på boden.",
+ "item.lamp.name": "lampen",
+ "item.lamp.names": [
+  "lampen",
+  "lykten",
+  "lampe pluginen"
+ ],
+ "item.lamp.description": "En lampe-plugin. Lyset er klart – og ingen andre får vite hvor du lyser.",
+ "item.lamp.here": "En lampe ligger på disken.",
+ "item.translators.name": "oversetterne",
+ "item.translators.names": [
+  "oversetterne",
+  "oversetteren"
+ ],
+ "item.translators.description": "Frivillige fra alle land som oversetter byens ord til sine egne språk – gratis, fordi de vil at alle skal forstå.",
+ "item.translators.here": "Oversettere sitter bøyd over papirene sine ved de lange bordene.",
+ "item.phrasebook.name": "parløren",
+ "item.phrasebook.names": [
+  "parløren",
+  "boka",
+  "ordboka"
+ ],
+ "item.phrasebook.description": "En parlør fra juridisk til vanlige ord. \"Vilkår og betingelser\" betyr \"hva de egentlig gjør med stemmen din\".",
+ "item.phrasebook.here": "En liten parlør ligger på bordet.",
+ "item.cookies.name": "informasjonskapslene",
+ "item.cookies.names": [
+  "informasjonskapslene",
+  "cookiene",
+  "cookies",
+  "sporingskapslene"
+ ],
+ "item.cookies.description": "Sporingscookies! De følger etter deg overalt og skriver ned hvert skritt du tar.",
+ "item.cookies.here": "En sverm av små cookies sperrer stien og fniser.",
+ "item.guard.name": "vakten",
+ "item.guard.names": [
+  "vakten",
+  "roboten",
+  "vaktroboten"
+ ],
+ "item.guard.description": "Clouds vaktrobot. Den snakker bare i lange, lange setninger med bitteliten skrift.",
+ "item.guard.here": "En stor vaktrobot står foran porten.",
+ "item.egg.name": "det gylne stemmeegget",
+ "item.egg.names": [
+  "det gylne stemmeegget",
+  "stemmeegget",
+  "egget",
+  "gullegget"
+ ],
+ "item.egg.description": "Det gylne stemmeegget – svart og gull, med en rød lydbølge og fire bokstaver: O, V, O, S. Det tilhører alle.",
+ "item.egg.here": "På en pute bak glass ligger det gylne stemmeegget!",
+ "exit.square.market.names": [
+  "markedet",
+  "til venstre"
+ ],
+ "exit.square.market.here": "Til venstre ligger plugin-markedet.",
+ "exit.square.tower.names": [
+  "tårnet",
+  "opp"
+ ],
+ "exit.square.tower.here": "Opp en svingete trapp står oversetternes tårn.",
+ "exit.square.maze.names": [
+  "labyrinten",
+  "hekkene"
+ ],
+ "exit.square.maze.here": "Bak torget begynner personvernlabyrintens hekker.",
+ "exit.market.square.names": [
+  "tilbake",
+  "torget"
+ ],
+ "exit.market.square.here": "Veien tilbake til torget.",
+ "exit.tower.square.names": [
+  "tilbake",
+  "ned",
+  "torget"
+ ],
+ "exit.tower.square.here": "Trappen fører tilbake ned til torget.",
+ "exit.maze.square.names": [
+  "tilbake",
+  "torget"
+ ],
+ "exit.maze.square.here": "Veien tilbake til torget.",
+ "exit.maze.gate.names": [
+  "porten",
+  "ut",
+  "videre"
+ ],
+ "exit.maze.gate.here": "Bak hekkene ser du en kjempestor hvit port.",
+ "exit.gate.maze.names": [
+  "tilbake",
+  "labyrinten"
+ ],
+ "exit.gate.maze.here": "Veien tilbake inn i labyrinten.",
+ "exit.gate.vault.names": [
+  "inn",
+  "hvelvet"
+ ],
+ "exit.gate.vault.here": "Porten fører inn til Clouds hvelv.",
+ "exit.vault.gate.names": [
+  "tilbake",
+  "ut"
+ ],
+ "exit.vault.gate.here": "Veien tilbake ut til porten.",
+ "exit.vault.festival.names": [
+  "hjem",
+  "festen",
+  "åpenby"
+ ],
+ "exit.vault.festival.here": "Veien hjem til Åpenby og festen.",
+ "say.maze_dark": "Det er bekmørkt mellom hekkene. Du går ikke inn i labyrinten uten lys.",
+ "say.cookies_block": "Cookiene svermer rundt beina dine og fniser. \"Vi er bare her for å forbedre opplevelsen din!\" Du kommer ikke forbi dem.",
+ "say.guard_blocks": "\"Stopp,\" sier vakten. \"Ved å lese denne setningen godtar du at underavsnitt fire hundre og tolv, ledd ni …\" Den fortsetter og fortsetter. Du forstår ikke et ord.",
+ "say.need_egg": "Ikke uten egget! Hele byen venter på det.",
+ "say.fountain_look": "Du kikker ned i fontenen. Mellom småsteinene ligger en skinnende mynt – noens hell som venter på å bli gitt videre.",
+ "say.trader_lamp": "Kremmeren biter i mynten og gliser. \"En rettferdig pris!\" Han legger en lampe på disken. \"Åpen kildekode – du kan se hvordan den lyser.\"",
+ "say.stall_look": "Blant alt ditt og datt på boden står en tom krukke med tett lokk.",
+ "say.translators_look": "En oversetter ser opp og smiler. \"Skal du til Cloud? Da trenger du denne,\" sier hun og legger en liten parlør på bordet.",
+ "say.cookies_jar": "Du åpner krukken. Cookiene hviner – og én etter én hopper de ned i den. Du skrur lokket godt på. Ryddet!",
+ "say.guard_reads": "Du holder opp parløren og leser vaktens ord tilbake til den på vanlig norsk. Roboten blir stille, blunker og sier: \"Det … er jo ikke rettferdig i det hele tatt.\" Porten svinger opp.",
+ "say.ad_egg": "\"Nei, nei, nei!\" synger den sukkersøte stemmen. \"Du har ikke godtatt vilkårene! Det egget er vårt – vi har et klistremerke!\"",
+ "say.ad_gate": "En stor skjerm ved porten lyser opp med et rosa smil. \"Velkommen til Cloud! Alt er enklere hos oss. Bare godta vilkårene!\"",
+ "say.ad_vault": "\"Å, en gjest i hvelvet!\" synger den sukkersøte stemmen. \"Ikke rør noe. Eller godta i hvert fall vilkårene først.\"",
+ "say.ad_1": "\"Godta vilkårene!\" synger den sukkersøte stemmen. \"Det tar bare et sekund – å lese dem tar evigheter!\"",
+ "say.ad_2": "\"Hvorfor ha din egen stemme,\" synger den sukkersøte stemmen, \"når du kan leie vår?\"",
+ "say.ad_3": "\"Vi lytter!\" synger den sukkersøte stemmen. \"Alltid. For å betjene deg bedre.\"",
+ "say.ad_4": "\"Gratis den første måneden!\" synger den sukkersøte stemmen. \"Etterpå – det får vi se.\"",
+ "say.ad_5": "\"Bare klikk ja,\" synger den sukkersøte stemmen. \"Ja, ja, ja. For en flink kunde.\"",
+ "say.hint_money": "Ting koster penger på markedet.",
+ "say.hint_fountain": "Se på fontenen på torget.",
+ "say.hint_trader": "På markedet, si: bruk mynten på kremmeren.",
+ "say.hint_take_lamp": "Ta lampen.",
+ "say.hint_cookies": "Cookiene i labyrinten trenger et sted å være.",
+ "say.hint_stall": "Se på boden på markedet.",
+ "say.hint_jar": "I labyrinten, si: bruk krukken på cookiene.",
+ "say.hint_guard": "Vakten snakker bare juridisk.",
+ "say.hint_tower": "Oversetterne i tårnet kan hjelpe.",
+ "say.hint_phrasebook": "Ved porten, si: bruk parløren på vakten.",
+ "say.hint_egg": "Ta egget i hvelvet.",
+ "say.hint_go": "Gå hjem til festen!"
+}

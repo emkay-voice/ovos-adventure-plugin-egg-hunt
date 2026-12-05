@@ -1,0 +1,339 @@
+{
+ "format": 1,
+ "id": "egg-hunt",
+ "start": "square",
+ "win": "festival",
+ "music": {
+  "style": "funk",
+  "tempo": 96,
+  "parts": [
+   "drums",
+   "bass",
+   "guitar",
+   "organ"
+  ],
+  "volume": 0.22
+ },
+ "win_music": {
+  "style": "march",
+  "volume": 0.35
+ },
+ "voices": {
+  "ad": {
+   "picture": "ad_on",
+   "off": "ad_off",
+   "at": [
+    690,
+    18,
+    92
+   ],
+   "rooms": [
+    "square",
+    "market",
+    "maze",
+    "gate",
+    "vault"
+   ],
+   "chatter": [
+    "ad_1",
+    "ad_2",
+    "ad_3",
+    "ad_4",
+    "ad_5"
+   ],
+   "every": 4
+  }
+ },
+ "rooms": {
+  "square": {
+   "exits": {
+    "market": {},
+    "tower": {},
+    "maze": {}
+   }
+  },
+  "market": {
+   "exits": {
+    "square": {}
+   }
+  },
+  "tower": {
+   "exits": {
+    "square": {}
+   }
+  },
+  "maze": {
+   "dark": true,
+   "dark_say": "maze_dark",
+   "exits": {
+    "square": {},
+    "gate": {
+     "locked": "cookies_gone",
+     "locked_say": "cookies_block"
+    }
+   }
+  },
+  "gate": {
+   "exits": {
+    "maze": {},
+    "vault": {
+     "locked": "gate_open",
+     "locked_say": "guard_blocks"
+    }
+   }
+  },
+  "vault": {
+   "exits": {
+    "gate": {},
+    "festival": {
+     "locked": "has:egg",
+     "locked_say": "need_egg"
+    }
+   }
+  },
+  "festival": {
+   "exits": {}
+  }
+ },
+ "items": {
+  "pedestal": {
+   "in": "square",
+   "at": [
+    330,
+    230,
+    150
+   ]
+  },
+  "fountain": {
+   "in": "square",
+   "at": [
+    50,
+    250,
+    180
+   ]
+  },
+  "coin": {
+   "in": "square",
+   "hidden": true,
+   "take": true,
+   "at": [
+    240,
+    400,
+    60
+   ]
+  },
+  "trader": {
+   "in": "market",
+   "at": [
+    300,
+    170,
+    200
+   ]
+  },
+  "stall": {
+   "in": "market",
+   "at": [
+    560,
+    230,
+    190
+   ]
+  },
+  "jar": {
+   "in": "market",
+   "hidden": true,
+   "take": true,
+   "at": [
+    600,
+    180,
+    70
+   ]
+  },
+  "lamp": {
+   "in": "market",
+   "hidden": true,
+   "take": true,
+   "light": true,
+   "at": [
+    210,
+    380,
+    80
+   ]
+  },
+  "translators": {
+   "in": "tower",
+   "at": [
+    280,
+    200,
+    220
+   ]
+  },
+  "phrasebook": {
+   "in": "tower",
+   "hidden": true,
+   "take": true,
+   "at": [
+    560,
+    390,
+    70
+   ]
+  },
+  "cookies": {
+   "in": "maze",
+   "at": [
+    330,
+    260,
+    170
+   ]
+  },
+  "guard": {
+   "in": "gate",
+   "at": [
+    520,
+    190,
+    210
+   ]
+  },
+  "egg": {
+   "in": "vault",
+   "take": true,
+   "at": [
+    360,
+    205,
+    80
+   ]
+  }
+ },
+ "actions": [
+  {
+   "look": "fountain",
+   "unless": "coin_seen",
+   "set": "coin_seen",
+   "show": "coin",
+   "say": "fountain_look"
+  },
+  {
+   "use": "coin",
+   "on": "trader",
+   "unless": "lamp_bought",
+   "set": "lamp_bought",
+   "remove": "coin",
+   "show": "lamp",
+   "say": "trader_lamp"
+  },
+  {
+   "look": "stall",
+   "unless": "jar_seen",
+   "set": "jar_seen",
+   "show": "jar",
+   "say": "stall_look"
+  },
+  {
+   "look": "translators",
+   "unless": "book_seen",
+   "set": "book_seen",
+   "show": "phrasebook",
+   "say": "translators_look"
+  },
+  {
+   "use": "jar",
+   "on": "cookies",
+   "unless": "cookies_gone",
+   "set": "cookies_gone",
+   "remove": "jar",
+   "say": "cookies_jar"
+  },
+  {
+   "use": "phrasebook",
+   "on": "guard",
+   "unless": "gate_open",
+   "set": "gate_open",
+   "say": "guard_reads"
+  },
+  {
+   "take": "egg",
+   "voice": "ad",
+   "say": "ad_egg"
+  },
+  {
+   "go": "gate",
+   "unless": "at_gate",
+   "set": "at_gate",
+   "voice": "ad",
+   "say": "ad_gate"
+  },
+  {
+   "go": "vault",
+   "unless": "in_vault",
+   "set": "in_vault",
+   "voice": "ad",
+   "say": "ad_vault"
+  }
+ ],
+ "hints": [
+  {
+   "unless": [
+    "lamp_bought",
+    "has:coin"
+   ],
+   "say": [
+    "hint_money",
+    "hint_fountain"
+   ]
+  },
+  {
+   "unless": "lamp_bought",
+   "say": [
+    "hint_trader"
+   ]
+  },
+  {
+   "unless": "has:lamp",
+   "say": [
+    "hint_take_lamp"
+   ]
+  },
+  {
+   "unless": [
+    "cookies_gone",
+    "has:jar"
+   ],
+   "say": [
+    "hint_cookies",
+    "hint_stall"
+   ]
+  },
+  {
+   "unless": "cookies_gone",
+   "say": [
+    "hint_jar"
+   ]
+  },
+  {
+   "unless": [
+    "gate_open",
+    "has:phrasebook"
+   ],
+   "say": [
+    "hint_guard",
+    "hint_tower"
+   ]
+  },
+  {
+   "unless": "gate_open",
+   "say": [
+    "hint_phrasebook"
+   ]
+  },
+  {
+   "unless": "has:egg",
+   "say": [
+    "hint_egg"
+   ]
+  },
+  {
+   "say": [
+    "hint_go"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "title": "The Great Egg Hunt",
+ "names": [
+  "the great egg hunt",
+  "the egg hunt",
+  "egg hunt",
+  "the voice egg"
+ ],
+ "about": "The golden Voice Egg has been stolen by Cloud, a company that wants every voice to go through its servers. Get it back!",
+ "intro": [
+  "It's the morning of the Voice Festival in Openville – but the golden Voice Egg is gone from its pedestal on the square!",
+  "Only a sticky label is left behind: \"Property of Cloud. All rights reserved.\" Somebody has to get the egg back before the festival starts – and that somebody is you."
+ ],
+ "win": [
+  "You carry the golden Voice Egg out of the vault and all the way back to Openville. The whole town is waiting on the square.",
+  "You set the egg on its pedestal, it glows, and every voice in town sings at once – in all their languages, and nobody listening in. The festival can begin. You did it!"
+ ],
+ "room.square.name": "the town square",
+ "room.square.names": [
+  "town square",
+  "square",
+  "the square",
+  "openville"
+ ],
+ "room.square.description": "Openville's town square, all decked out for the Voice Festival. Flags and lanterns everywhere – and an empty pedestal in the middle.",
+ "room.market.name": "the plugin market",
+ "room.market.names": [
+  "plugin market",
+  "market",
+  "the market"
+ ],
+ "room.market.description": "The plugin market. Stalls full of plugins: ears, mouths, lamps and little gadgets, all free to take apart.",
+ "room.tower.name": "the translators' tower",
+ "room.tower.names": [
+  "translators' tower",
+  "translators tower",
+  "tower",
+  "the tower"
+ ],
+ "room.tower.description": "The translators' tower. Up here people from every country sit at long tables, turning words from one language into another.",
+ "room.maze.name": "the privacy maze",
+ "room.maze.names": [
+  "privacy maze",
+  "maze",
+  "the maze",
+  "the labyrinth",
+  "labyrinth"
+ ],
+ "room.maze.description": "The privacy maze: tall hedges, narrow paths, and the feeling that someone is counting your every step.",
+ "room.gate.name": "Cloud's gate",
+ "room.gate.names": [
+  "cloud's gate",
+  "gate",
+  "the gate",
+  "the cloud gate"
+ ],
+ "room.gate.description": "A huge white gate with a cloud logo. Behind it a shiny tower vanishes into the clouds.",
+ "room.vault.name": "the vault",
+ "room.vault.names": [
+  "vault",
+  "the vault",
+  "the treasure room"
+ ],
+ "room.vault.description": "Cloud's vault: white walls, humming servers, and voices from all over the world locked up in little boxes.",
+ "room.festival.name": "the festival",
+ "room.festival.names": [
+  "festival",
+  "the festival",
+  "home"
+ ],
+ "room.festival.description": "The festival.",
+ "item.pedestal.name": "the pedestal",
+ "item.pedestal.names": [
+  "pedestal",
+  "the pedestal",
+  "the stand"
+ ],
+ "item.pedestal.description": "An empty stone pedestal. A sticky label says: \"Property of Cloud. All rights reserved.\"",
+ "item.fountain.name": "the fountain",
+ "item.fountain.names": [
+  "fountain",
+  "the fountain",
+  "the well"
+ ],
+ "item.fountain.description": "A fountain shaped like a big ear. People throw coins in it for luck.",
+ "item.fountain.here": "A fountain splashes at the edge of the square.",
+ "item.coin.name": "the coin",
+ "item.coin.names": [
+  "coin",
+  "the coin",
+  "the gold coin",
+  "money"
+ ],
+ "item.coin.description": "A shiny coin from the fountain.",
+ "item.coin.here": "A coin gleams on the cobbles.",
+ "item.trader.name": "the trader",
+ "item.trader.names": [
+  "trader",
+  "the trader",
+  "the plugin trader",
+  "the seller"
+ ],
+ "item.trader.description": "The plugin trader. \"Everything I sell is open,\" he says. \"You can see how it works – and fix it yourself.\"",
+ "item.trader.here": "A trader in a patchwork coat stands at the busiest stall.",
+ "item.stall.name": "the stall",
+ "item.stall.names": [
+  "stall",
+  "the stall",
+  "the junk stall",
+  "the table"
+ ],
+ "item.stall.description": "A stall piled with odds and ends, half of them made of glass.",
+ "item.stall.here": "Next to him there is a stall full of odds and ends.",
+ "item.jar.name": "the jar",
+ "item.jar.names": [
+  "jar",
+  "the jar",
+  "the glass jar"
+ ],
+ "item.jar.description": "An empty cookie jar with a tight lid. The label says: \"Clear me whenever you like.\"",
+ "item.jar.here": "An empty jar stands on the stall.",
+ "item.lamp.name": "the lamp",
+ "item.lamp.names": [
+  "lamp",
+  "the lamp",
+  "the lantern",
+  "lantern",
+  "the lamp plugin"
+ ],
+ "item.lamp.description": "A lamp plugin. Its light is bright – and nobody else gets to know where you shine it.",
+ "item.lamp.here": "A lamp lies on the counter.",
+ "item.translators.name": "the translators",
+ "item.translators.names": [
+  "translators",
+  "the translators",
+  "the translator",
+  "translator"
+ ],
+ "item.translators.description": "Volunteers from every country, translating the town's words into their own languages – for free, because they want everyone to understand.",
+ "item.translators.here": "Translators bend over their papers at the long tables.",
+ "item.phrasebook.name": "the phrasebook",
+ "item.phrasebook.names": [
+  "phrasebook",
+  "the phrasebook",
+  "the book",
+  "book"
+ ],
+ "item.phrasebook.description": "A phrasebook from Legalese to plain words. \"Terms and conditions\" means \"what they really do with your voice\".",
+ "item.phrasebook.here": "A little phrasebook lies on the table.",
+ "item.cookies.name": "the cookies",
+ "item.cookies.names": [
+  "cookies",
+  "the cookies",
+  "the tracking cookies",
+  "tracking cookies"
+ ],
+ "item.cookies.description": "Tracking cookies! They follow you everywhere and write down every step you take.",
+ "item.cookies.here": "A swarm of little cookies blocks the path, giggling.",
+ "item.guard.name": "the guard",
+ "item.guard.names": [
+  "guard",
+  "the guard",
+  "the robot",
+  "robot",
+  "the guard robot"
+ ],
+ "item.guard.description": "Cloud's guard robot. It speaks only in long, long sentences in the tiniest print.",
+ "item.guard.here": "A big guard robot stands in front of the gate.",
+ "item.egg.name": "the golden Voice Egg",
+ "item.egg.names": [
+  "golden voice egg",
+  "voice egg",
+  "egg",
+  "the egg",
+  "the golden egg",
+  "the voice egg"
+ ],
+ "item.egg.description": "The golden Voice Egg – black and gold, with a red sound wave and four letters on it: O, V, O, S. It belongs to everyone.",
+ "item.egg.here": "On a cushion behind glass lies the golden Voice Egg!",
+ "exit.square.market.names": [
+  "the market",
+  "market",
+  "left"
+ ],
+ "exit.square.market.here": "On the left lies the plugin market.",
+ "exit.square.tower.names": [
+  "the tower",
+  "tower",
+  "up"
+ ],
+ "exit.square.tower.here": "Up a winding stair stands the translators' tower.",
+ "exit.square.maze.names": [
+  "the maze",
+  "maze",
+  "the hedges"
+ ],
+ "exit.square.maze.here": "Behind the square the hedges of the privacy maze begin.",
+ "exit.market.square.names": [
+  "back",
+  "the square"
+ ],
+ "exit.market.square.here": "The way back to the square.",
+ "exit.tower.square.names": [
+  "back",
+  "down",
+  "the square"
+ ],
+ "exit.tower.square.here": "The stair leads back down to the square.",
+ "exit.maze.square.names": [
+  "back",
+  "the square"
+ ],
+ "exit.maze.square.here": "The way back to the square.",
+ "exit.maze.gate.names": [
+  "the gate",
+  "gate",
+  "out"
+ ],
+ "exit.maze.gate.here": "Behind the hedges you can see a huge white gate.",
+ "exit.gate.maze.names": [
+  "back",
+  "the maze"
+ ],
+ "exit.gate.maze.here": "The way back into the maze.",
+ "exit.gate.vault.names": [
+  "in",
+  "the vault",
+  "vault"
+ ],
+ "exit.gate.vault.here": "The gate leads into Cloud's vault.",
+ "exit.vault.gate.names": [
+  "back",
+  "out"
+ ],
+ "exit.vault.gate.here": "The way back out to the gate.",
+ "exit.vault.festival.names": [
+  "home",
+  "the festival",
+  "festival",
+  "openville"
+ ],
+ "exit.vault.festival.here": "The road home to Openville and the festival.",
+ "say.maze_dark": "It's pitch dark between the hedges. You won't go into the maze without a light.",
+ "say.cookies_block": "The cookies swarm around your legs, giggling. \"We're only here to improve your experience!\" You can't get past them.",
+ "say.guard_blocks": "\"Halt,\" says the guard. \"By reading this sentence you agree that subsection four hundred and twelve, paragraph nine …\" It goes on and on. You don't understand a word.",
+ "say.need_egg": "Not without the egg! The whole town is waiting for it.",
+ "say.fountain_look": "You look into the fountain. Among the pebbles lies a shiny coin – somebody's luck, waiting to be passed on.",
+ "say.trader_lamp": "The trader bites the coin and grins. \"A fair price!\" He puts a lamp on the counter. \"Open source – you can see how it shines.\"",
+ "say.stall_look": "Among the odds and ends on the stall stands an empty jar with a tight lid.",
+ "say.translators_look": "A translator looks up and smiles. \"Going to Cloud? You'll need this,\" she says, and puts a little phrasebook on the table.",
+ "say.cookies_jar": "You open the jar. The cookies shriek – and one by one they hop inside. You put the lid on tight. Clear!",
+ "say.guard_reads": "You hold up the phrasebook and read the guard's words back to it in plain language. The robot goes quiet, blinks and says: \"That … isn't fair at all.\" The gate swings open.",
+ "say.ad_egg": "\"No, no, no!\" sings the sugary voice. \"You haven't accepted the terms! That egg is ours – we have a sticker!\"",
+ "say.ad_gate": "A big screen next to the gate lights up with a pink smile. \"Welcome to Cloud! Everything is easier with us. Just accept the terms!\"",
+ "say.ad_vault": "\"Ooh, a visitor in the vault!\" sings the sugary voice. \"Don't touch anything. Or at least accept the terms first.\"",
+ "say.ad_1": "\"Accept the terms!\" sings the sugary voice. \"It only takes a second – reading them takes forever!\"",
+ "say.ad_2": "\"Why have your own voice,\" sings the sugary voice, \"when you can rent ours?\"",
+ "say.ad_3": "\"We're listening!\" sings the sugary voice. \"Always. To serve you better.\"",
+ "say.ad_4": "\"Free for the first month!\" sings the sugary voice. \"After that – we'll see.\"",
+ "say.ad_5": "\"Just click yes,\" sings the sugary voice. \"Yes, yes, yes. That's a good customer.\"",
+ "say.hint_money": "Things cost money at the market.",
+ "say.hint_fountain": "Look at the fountain on the square.",
+ "say.hint_trader": "In the market, say: use the coin on the trader.",
+ "say.hint_take_lamp": "Take the lamp.",
+ "say.hint_cookies": "The cookies in the maze need somewhere to go.",
+ "say.hint_stall": "Look at the stall in the market.",
+ "say.hint_jar": "In the maze, say: use the jar on the cookies.",
+ "say.hint_guard": "The guard speaks only Legalese.",
+ "say.hint_tower": "The translators in the tower can help.",
+ "say.hint_phrasebook": "At the gate, say: use the phrasebook on the guard.",
+ "say.hint_egg": "Take the egg from the vault.",
+ "say.hint_go": "Go home to the festival!"
+}

@@ -1,0 +1,270 @@
+{
+ "title": "La Gran Recerca de l'Ou",
+ "names": [
+  "la gran recerca de l'ou",
+  "la recerca de l'ou",
+  "recerca de l'ou",
+  "l'ou de les veus"
+ ],
+ "about": "Cloud, una empresa que vol que totes les veus passin pels seus servidors, ha robat l'ou d'or de les veus. Recupera'l!",
+ "intro": [
+  "És el matí de la Festa de les Veus a Vilaoberta – però l'ou d'or de les veus ha desaparegut del seu pedestal a la plaça!",
+  "Només hi queda un adhesiu: \"Propietat de Cloud. Tots els drets reservats.\" Algú ha de recuperar l'ou abans que comenci la festa – i aquest algú ets tu."
+ ],
+ "win": [
+  "Treus l'ou d'or de la cambra cuirassada i el portes fins a Vilaoberta. Tota la vila espera a la plaça.",
+  "Poses l'ou al seu pedestal, brilla, i totes les veus de la vila canten alhora – en tots els seus idiomes, i sense que ningú escolti d'amagat. Ja pot començar la festa. Ho has aconseguit!"
+ ],
+ "room.square.name": "la plaça",
+ "room.square.names": [
+  "plaça",
+  "la plaça",
+  "plaça major",
+  "vilaoberta"
+ ],
+ "room.square.description": "La plaça de Vilaoberta, guarnida per a la Festa de les Veus. Banderetes i fanalets pertot arreu – i al mig un pedestal buit.",
+ "room.market.name": "el mercat de plugins",
+ "room.market.names": [
+  "mercat de plugins",
+  "mercat",
+  "el mercat"
+ ],
+ "room.market.description": "El mercat de plugins. Parades plenes de plugins: orelles, boques, llums i andròmines, que es poden desmuntar totes.",
+ "room.tower.name": "la torre dels traductors",
+ "room.tower.names": [
+  "torre dels traductors",
+  "torre",
+  "la torre"
+ ],
+ "room.tower.description": "La torre dels traductors. Aquí dalt, gent de tots els països asseguda a taules llargues converteix paraules d'un idioma a un altre.",
+ "room.maze.name": "el laberint de la privadesa",
+ "room.maze.names": [
+  "laberint de la privadesa",
+  "laberint",
+  "el laberint"
+ ],
+ "room.maze.description": "El laberint de la privadesa: bardisses altes, corriols estrets i la sensació que algú compta cada pas que fas.",
+ "room.gate.name": "la porta de Cloud",
+ "room.gate.names": [
+  "porta de cloud",
+  "porta",
+  "la porta",
+  "portalada",
+  "la portalada"
+ ],
+ "room.gate.description": "Una porta blanca enorme amb el logotip d'un núvol. Al darrere, una torre lluent desapareix entre els núvols.",
+ "room.vault.name": "la cambra cuirassada",
+ "room.vault.names": [
+  "cambra cuirassada",
+  "la cambra cuirassada",
+  "cambra",
+  "la cambra",
+  "sala del tresor"
+ ],
+ "room.vault.description": "La cambra cuirassada de Cloud: parets blanques, servidors que brunzen i veus de tot el món tancades en capsetes.",
+ "room.festival.name": "la festa",
+ "room.festival.names": [
+  "festa",
+  "la festa",
+  "casa"
+ ],
+ "room.festival.description": "La festa.",
+ "item.pedestal.name": "el pedestal",
+ "item.pedestal.names": [
+  "pedestal",
+  "el pedestal"
+ ],
+ "item.pedestal.description": "Un pedestal de pedra buit. Un adhesiu diu: \"Propietat de Cloud. Tots els drets reservats.\"",
+ "item.fountain.name": "la font",
+ "item.fountain.names": [
+  "font",
+  "la font",
+  "pou",
+  "el pou"
+ ],
+ "item.fountain.description": "Una font amb forma d'orella gran. La gent hi llença monedes per tenir sort.",
+ "item.fountain.here": "Una font esquitxa a la vora de la plaça.",
+ "item.coin.name": "la moneda",
+ "item.coin.names": [
+  "moneda",
+  "la moneda",
+  "moneda d'or",
+  "diners"
+ ],
+ "item.coin.description": "Una moneda lluent treta de la font.",
+ "item.coin.here": "Una moneda brilla entre les llambordes.",
+ "item.trader.name": "el marxant",
+ "item.trader.names": [
+  "marxant",
+  "el marxant",
+  "marxant de plugins",
+  "venedor",
+  "el venedor"
+ ],
+ "item.trader.description": "El marxant de plugins. \"Tot el que venc és obert\", diu. \"Pots veure com funciona – i arreglar-ho tu mateix.\"",
+ "item.trader.here": "Un marxant amb un abric apedaçat atén la parada més concorreguda.",
+ "item.stall.name": "la parada",
+ "item.stall.names": [
+  "parada",
+  "la parada",
+  "parada d'andròmines",
+  "taula",
+  "la taula"
+ ],
+ "item.stall.description": "Una parada plena d'andròmines, la meitat de vidre.",
+ "item.stall.here": "Al seu costat hi ha una parada plena d'andròmines.",
+ "item.jar.name": "el pot",
+ "item.jar.names": [
+  "pot",
+  "el pot",
+  "pot de vidre",
+  "flascó",
+  "el flascó"
+ ],
+ "item.jar.description": "Un pot de galetes buit amb una tapa ben tancada. L'etiqueta diu: \"Buida'm quan vulguis.\"",
+ "item.jar.here": "Damunt la parada hi ha un pot buit.",
+ "item.lamp.name": "el llum",
+ "item.lamp.names": [
+  "llum",
+  "el llum",
+  "fanal",
+  "el fanal",
+  "plugin llum",
+  "llanterna",
+  "la llanterna"
+ ],
+ "item.lamp.description": "Un plugin llum. La seva llum és intensa – i ningú més sap cap on l'apuntes.",
+ "item.lamp.here": "Damunt el taulell hi ha un llum.",
+ "item.translators.name": "els traductors",
+ "item.translators.names": [
+  "traductors",
+  "els traductors",
+  "traductora",
+  "la traductora",
+  "traductor",
+  "el traductor"
+ ],
+ "item.translators.description": "Voluntaris de tots els països que tradueixen les paraules de la vila als seus propis idiomes – de franc, perquè volen que tothom ho entengui.",
+ "item.translators.here": "A les taules llargues, els traductors s'inclinen sobre els seus papers.",
+ "item.phrasebook.name": "la guia de conversa",
+ "item.phrasebook.names": [
+  "guia de conversa",
+  "la guia de conversa",
+  "guia",
+  "la guia",
+  "llibre",
+  "el llibre"
+ ],
+ "item.phrasebook.description": "Una guia del llenguatge jurídic a paraules normals. \"Termes i condicions\" vol dir \"el que de veritat fan amb la teva veu\".",
+ "item.phrasebook.here": "Damunt la taula hi ha una petita guia de conversa.",
+ "item.cookies.name": "les galetes",
+ "item.cookies.names": [
+  "galetes",
+  "les galetes",
+  "cookies",
+  "les cookies",
+  "galetes de rastreig"
+ ],
+ "item.cookies.description": "Galetes de rastreig! Et segueixen pertot arreu i anoten cada pas que fas.",
+ "item.cookies.here": "Un eixam de galetes diminutes bloqueja el camí entre rialletes.",
+ "item.guard.name": "el guàrdia",
+ "item.guard.names": [
+  "guàrdia",
+  "el guàrdia",
+  "robot",
+  "el robot",
+  "robot guardià"
+ ],
+ "item.guard.description": "El robot guardià de Cloud. Només parla amb frases llarguíssimes en lletra petitíssima.",
+ "item.guard.here": "Davant la porta hi ha un gran robot guardià.",
+ "item.egg.name": "l'ou d'or de les veus",
+ "item.egg.names": [
+  "ou d'or de les veus",
+  "l'ou d'or de les veus",
+  "ou de les veus",
+  "ou",
+  "l'ou",
+  "ou d'or",
+  "l'ou d'or"
+ ],
+ "item.egg.description": "L'ou d'or de les veus – negre i daurat, amb una ona de so vermella i quatre lletres: O, V, O, S. És de tothom.",
+ "item.egg.here": "Damunt un coixí darrere un vidre hi ha l'ou d'or de les veus!",
+ "exit.square.market.names": [
+  "a l'esquerra"
+ ],
+ "exit.square.market.here": "A l'esquerra hi ha el mercat de plugins.",
+ "exit.square.tower.names": [
+  "amunt",
+  "l'escala"
+ ],
+ "exit.square.tower.here": "Pujant una escala de cargol hi ha la torre dels traductors.",
+ "exit.square.maze.names": [
+  "les bardisses"
+ ],
+ "exit.square.maze.here": "Darrere la plaça comencen les bardisses del laberint de la privadesa.",
+ "exit.market.square.names": [
+  "enrere"
+ ],
+ "exit.market.square.here": "El camí de tornada a la plaça.",
+ "exit.tower.square.names": [
+  "enrere",
+  "avall"
+ ],
+ "exit.tower.square.here": "L'escala baixa de tornada a la plaça.",
+ "exit.maze.square.names": [
+  "enrere"
+ ],
+ "exit.maze.square.here": "El camí de tornada a la plaça.",
+ "exit.maze.gate.names": [
+  "fora",
+  "endavant"
+ ],
+ "exit.maze.gate.here": "Darrere les bardisses veus una porta blanca enorme.",
+ "exit.gate.maze.names": [
+  "enrere"
+ ],
+ "exit.gate.maze.here": "El camí de tornada al laberint.",
+ "exit.gate.vault.names": [
+  "dins"
+ ],
+ "exit.gate.vault.here": "La porta porta a la cambra cuirassada de Cloud.",
+ "exit.vault.gate.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.vault.gate.here": "El camí de tornada fins a la porta.",
+ "exit.vault.festival.names": [
+  "a casa"
+ ],
+ "exit.vault.festival.here": "El camí a casa, a Vilaoberta i a la festa.",
+ "say.maze_dark": "Entre les bardisses és fosc com una gola de llop. Sense llum no entres al laberint.",
+ "say.cookies_block": "Les galetes voltegen al voltant de les teves cames entre rialletes. \"Només som aquí per millorar la teva experiència!\" No pots passar.",
+ "say.guard_blocks": "\"Alto\", diu el guàrdia. \"En llegir aquesta frase acceptes que el subapartat quatre-cents dotze, paràgraf nou …\" I continua i continua. No entens ni una paraula.",
+ "say.need_egg": "Sense l'ou, no! Tota la vila l'està esperant.",
+ "say.fountain_look": "Mires dins la font. Entre els còdols hi ha una moneda lluent – la sort d'algú, que espera que la passin a un altre.",
+ "say.trader_lamp": "El marxant mossega la moneda i somriu. \"Un preu just!\" Posa un llum damunt el taulell. \"Codi obert – pots veure com fa llum.\"",
+ "say.stall_look": "Entre totes les andròmines de la parada hi ha un pot buit amb una tapa ben tancada.",
+ "say.translators_look": "Una traductora aixeca la vista i somriu. \"Vas a Cloud? Doncs et caldrà això\", diu, i deixa una petita guia de conversa damunt la taula.",
+ "say.cookies_jar": "Obres el pot. Les galetes xisclen – i una a una s'hi fiquen a dins. Cargoles bé la tapa. Esborrades!",
+ "say.guard_reads": "Alces la guia de conversa i li llegeixes al guàrdia les seves pròpies paraules en llenguatge planer. El robot calla, parpelleja i diu: \"Això … no és gens just.\" La porta s'obre.",
+ "say.ad_egg": "\"No, no, no!\", canta la veu ensucrada. \"No has acceptat els termes! Aquest ou és nostre – té el nostre adhesiu!\"",
+ "say.ad_gate": "Una gran pantalla al costat de la porta s'encén amb un somriure rosa. \"Benvingut a Cloud! Amb nosaltres tot és més fàcil. Només accepta els termes!\"",
+ "say.ad_vault": "\"Oh, una visita a la cambra!\", canta la veu ensucrada. \"No toquis res. O almenys accepta primer els termes.\"",
+ "say.ad_1": "\"Accepta els termes!\", canta la veu ensucrada. \"Només és un segon – llegir-los és una eternitat!\"",
+ "say.ad_2": "\"Per què tenir la teva pròpia veu\", canta la veu ensucrada, \"si pots llogar la nostra?\"",
+ "say.ad_3": "\"T'escoltem!\", canta la veu ensucrada. \"Sempre. Per servir-te millor.\"",
+ "say.ad_4": "\"El primer mes de franc!\", canta la veu ensucrada. \"Després – ja veurem.\"",
+ "say.ad_5": "\"Tu només prem que sí\", canta la veu ensucrada. \"Sí, sí, sí. Quin bon client.\"",
+ "say.hint_money": "Al mercat les coses costen diners.",
+ "say.hint_fountain": "Mira la font de la plaça.",
+ "say.hint_trader": "Al mercat, digues: fes servir la moneda al marxant.",
+ "say.hint_take_lamp": "Agafa el llum.",
+ "say.hint_cookies": "Les galetes del laberint necessiten un lloc on estar.",
+ "say.hint_stall": "Mira la parada del mercat.",
+ "say.hint_jar": "Al laberint, digues: fes servir el pot a les galetes.",
+ "say.hint_guard": "El guàrdia només parla llenguatge jurídic.",
+ "say.hint_tower": "Els traductors de la torre et poden ajudar.",
+ "say.hint_phrasebook": "A la porta, digues: fes servir la guia al guàrdia.",
+ "say.hint_egg": "Agafa l'ou a la cambra cuirassada.",
+ "say.hint_go": "Torna a casa, a la festa!"
+}

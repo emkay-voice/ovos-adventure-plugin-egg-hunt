@@ -1,0 +1,276 @@
+{
+ "title": "La Grande Chasse à l'œuf",
+ "names": [
+  "la grande chasse à l'œuf",
+  "la chasse à l'œuf",
+  "chasse à l'œuf",
+  "l'œuf des voix"
+ ],
+ "about": "L'œuf d'or des voix a été volé par Cloud, une entreprise qui veut que toutes les voix passent par ses serveurs. Récupère-le !",
+ "intro": [
+  "C'est le matin de la fête des voix à Villeouverte – mais l'œuf d'or des voix a disparu de son socle sur la place !",
+  "Il ne reste qu'une étiquette collante : « Propriété de Cloud. Tous droits réservés. » Quelqu'un doit récupérer l'œuf avant le début de la fête – et ce quelqu'un, c'est toi."
+ ],
+ "win": [
+  "Tu sors l'œuf d'or du coffre et tu le rapportes jusqu'à Villeouverte. Toute la ville attend sur la place.",
+  "Tu poses l'œuf sur son socle, il brille, et toutes les voix de la ville chantent en même temps – dans toutes leurs langues, sans que personne n'écoute en cachette. La fête peut commencer. Tu as réussi !"
+ ],
+ "room.square.name": "la place",
+ "room.square.names": [
+  "place",
+  "la place",
+  "la grand-place",
+  "villeouverte"
+ ],
+ "room.square.description": "La place de Villeouverte, décorée pour la fête des voix. Des drapeaux et des lampions partout – et un socle vide au milieu.",
+ "room.market.name": "le marché aux plugins",
+ "room.market.names": [
+  "marché aux plugins",
+  "marché",
+  "le marché"
+ ],
+ "room.market.description": "Le marché aux plugins. Des étals pleins de plugins : des oreilles, des bouches, des lampes et des petits gadgets, qu'on a tous le droit de démonter.",
+ "room.tower.name": "la tour des traducteurs",
+ "room.tower.names": [
+  "tour des traducteurs",
+  "tour",
+  "la tour"
+ ],
+ "room.tower.description": "La tour des traducteurs. Là-haut, des gens de tous les pays, assis à de longues tables, font passer les mots d'une langue à l'autre.",
+ "room.maze.name": "le labyrinthe de la vie privée",
+ "room.maze.names": [
+  "labyrinthe de la vie privée",
+  "labyrinthe",
+  "le labyrinthe"
+ ],
+ "room.maze.description": "Le labyrinthe de la vie privée : de hautes haies, des sentiers étroits et l'impression que quelqu'un compte chacun de tes pas.",
+ "room.gate.name": "la porte de Cloud",
+ "room.gate.names": [
+  "porte de cloud",
+  "porte",
+  "la porte",
+  "portail",
+  "le portail"
+ ],
+ "room.gate.description": "Une immense porte blanche avec un logo en forme de nuage. Derrière, une tour brillante disparaît dans les nuages.",
+ "room.vault.name": "le coffre-fort",
+ "room.vault.names": [
+  "coffre-fort",
+  "le coffre-fort",
+  "coffre",
+  "le coffre",
+  "salle du trésor"
+ ],
+ "room.vault.description": "Le coffre-fort de Cloud : des murs blancs, des serveurs qui bourdonnent et des voix du monde entier enfermées dans de petites boîtes.",
+ "room.festival.name": "la fête",
+ "room.festival.names": [
+  "fête",
+  "la fête",
+  "maison",
+  "la maison"
+ ],
+ "room.festival.description": "La fête.",
+ "item.pedestal.name": "le socle",
+ "item.pedestal.names": [
+  "socle",
+  "le socle",
+  "piédestal",
+  "le piédestal"
+ ],
+ "item.pedestal.description": "Un socle de pierre vide. Une étiquette dit : « Propriété de Cloud. Tous droits réservés. »",
+ "item.fountain.name": "la fontaine",
+ "item.fountain.names": [
+  "fontaine",
+  "la fontaine",
+  "puits",
+  "le puits"
+ ],
+ "item.fountain.description": "Une fontaine en forme de grande oreille. Les gens y jettent des pièces pour avoir de la chance.",
+ "item.fountain.here": "Une fontaine clapote au bord de la place.",
+ "item.coin.name": "la pièce",
+ "item.coin.names": [
+  "pièce",
+  "la pièce",
+  "pièce d'or",
+  "argent",
+  "l'argent"
+ ],
+ "item.coin.description": "Une pièce brillante tirée de la fontaine.",
+ "item.coin.here": "Une pièce brille entre les pavés.",
+ "item.trader.name": "le marchand",
+ "item.trader.names": [
+  "marchand",
+  "le marchand",
+  "marchand de plugins",
+  "vendeur",
+  "le vendeur"
+ ],
+ "item.trader.description": "Le marchand de plugins. « Tout ce que je vends est ouvert », dit-il. « Tu peux voir comment ça marche – et le réparer toi-même. »",
+ "item.trader.here": "Un marchand en manteau rapiécé se tient à l'étal le plus animé.",
+ "item.stall.name": "l'étal",
+ "item.stall.names": [
+  "étal",
+  "l'étal",
+  "étal de bric-à-brac",
+  "table",
+  "la table"
+ ],
+ "item.stall.description": "Un étal plein de bric-à-brac, dont la moitié est en verre.",
+ "item.stall.here": "À côté de lui, il y a un étal plein de bric-à-brac.",
+ "item.jar.name": "le bocal",
+ "item.jar.names": [
+  "bocal",
+  "le bocal",
+  "bocal en verre",
+  "pot",
+  "le pot"
+ ],
+ "item.jar.description": "Un bocal à biscuits vide avec un couvercle bien serré. L'étiquette dit : « Vide-moi quand tu veux. »",
+ "item.jar.here": "Un bocal vide est posé sur l'étal.",
+ "item.lamp.name": "la lampe",
+ "item.lamp.names": [
+  "lampe",
+  "la lampe",
+  "lanterne",
+  "la lanterne",
+  "plugin lampe"
+ ],
+ "item.lamp.description": "Un plugin lampe. Sa lumière est vive – et personne d'autre ne sait où tu l'éclaires.",
+ "item.lamp.here": "Une lampe est posée sur le comptoir.",
+ "item.translators.name": "les traducteurs",
+ "item.translators.names": [
+  "traducteurs",
+  "les traducteurs",
+  "traductrice",
+  "la traductrice",
+  "traducteur",
+  "le traducteur"
+ ],
+ "item.translators.description": "Des bénévoles de tous les pays qui traduisent les mots de la ville dans leurs propres langues – gratuitement, parce qu'ils veulent que tout le monde comprenne.",
+ "item.translators.here": "Des traducteurs sont penchés sur leurs papiers aux longues tables.",
+ "item.phrasebook.name": "le guide de conversation",
+ "item.phrasebook.names": [
+  "guide de conversation",
+  "le guide de conversation",
+  "guide",
+  "le guide",
+  "livre",
+  "le livre"
+ ],
+ "item.phrasebook.description": "Un guide du jargon juridique vers les mots de tous les jours. « Conditions générales » veut dire « ce qu'ils font vraiment de ta voix ».",
+ "item.phrasebook.here": "Un petit guide de conversation est posé sur la table.",
+ "item.cookies.name": "les cookies",
+ "item.cookies.names": [
+  "cookies",
+  "les cookies",
+  "biscuits",
+  "les biscuits",
+  "cookies traceurs"
+ ],
+ "item.cookies.description": "Des cookies traceurs ! Ils te suivent partout et notent chacun de tes pas.",
+ "item.cookies.here": "Un essaim de petits cookies bloque le chemin en gloussant.",
+ "item.guard.name": "le gardien",
+ "item.guard.names": [
+  "gardien",
+  "le gardien",
+  "robot",
+  "le robot",
+  "robot gardien"
+ ],
+ "item.guard.description": "Le robot gardien de Cloud. Il ne parle qu'en longues, longues phrases écrites en tout petits caractères.",
+ "item.guard.here": "Un grand robot gardien se dresse devant la porte.",
+ "item.egg.name": "l'œuf d'or des voix",
+ "item.egg.names": [
+  "œuf d'or des voix",
+  "l'œuf d'or des voix",
+  "œuf des voix",
+  "œuf",
+  "l'œuf",
+  "oeuf",
+  "l'oeuf",
+  "œuf d'or",
+  "l'œuf d'or"
+ ],
+ "item.egg.description": "L'œuf d'or des voix – noir et or, avec une onde sonore rouge et quatre lettres : O, V, O, S. Il appartient à tout le monde.",
+ "item.egg.here": "Sur un coussin derrière une vitre repose l'œuf d'or des voix !",
+ "exit.square.market.names": [
+  "à gauche"
+ ],
+ "exit.square.market.here": "À gauche se trouve le marché aux plugins.",
+ "exit.square.tower.names": [
+  "en haut",
+  "l'escalier"
+ ],
+ "exit.square.tower.here": "En haut d'un escalier en colimaçon se dresse la tour des traducteurs.",
+ "exit.square.maze.names": [
+  "les haies"
+ ],
+ "exit.square.maze.here": "Derrière la place commencent les haies du labyrinthe de la vie privée.",
+ "exit.market.square.names": [
+  "retour"
+ ],
+ "exit.market.square.here": "Le chemin du retour vers la place.",
+ "exit.tower.square.names": [
+  "retour",
+  "en bas"
+ ],
+ "exit.tower.square.here": "L'escalier redescend vers la place.",
+ "exit.maze.square.names": [
+  "retour"
+ ],
+ "exit.maze.square.here": "Le chemin du retour vers la place.",
+ "exit.maze.gate.names": [
+  "dehors",
+  "plus loin"
+ ],
+ "exit.maze.gate.here": "Derrière les haies, tu vois une immense porte blanche.",
+ "exit.gate.maze.names": [
+  "retour"
+ ],
+ "exit.gate.maze.here": "Le chemin du retour dans le labyrinthe.",
+ "exit.gate.vault.names": [
+  "dedans",
+  "à l'intérieur"
+ ],
+ "exit.gate.vault.here": "La porte mène au coffre-fort de Cloud.",
+ "exit.vault.gate.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.vault.gate.here": "Le chemin du retour vers la porte.",
+ "exit.vault.festival.names": [
+  "à la maison",
+  "chez moi"
+ ],
+ "exit.vault.festival.here": "Le chemin du retour vers Villeouverte et la fête.",
+ "say.maze_dark": "Il fait noir comme dans un four entre les haies. Tu n'entreras pas dans le labyrinthe sans lumière.",
+ "say.cookies_block": "Les cookies tourbillonnent autour de tes jambes en gloussant. « On est juste là pour améliorer ton expérience ! » Impossible de passer.",
+ "say.guard_blocks": "« Halte », dit le gardien. « En lisant cette phrase, tu acceptes que le sous-article quatre cent douze, alinéa neuf … » Ça n'en finit pas. Tu ne comprends pas un mot.",
+ "say.need_egg": "Pas sans l'œuf ! Toute la ville l'attend.",
+ "say.fountain_look": "Tu regardes dans la fontaine. Parmi les cailloux, il y a une pièce brillante – la chance de quelqu'un, qui attend d'être transmise.",
+ "say.trader_lamp": "Le marchand mord la pièce et sourit. « Un prix honnête ! » Il pose une lampe sur le comptoir. « Open source – tu peux voir comment elle brille. »",
+ "say.stall_look": "Parmi tout le bric-à-brac de l'étal, il y a un bocal vide avec un couvercle bien serré.",
+ "say.translators_look": "Une traductrice lève les yeux et sourit. « Tu vas chez Cloud ? Alors tu auras besoin de ça », dit-elle en posant un petit guide de conversation sur la table.",
+ "say.cookies_jar": "Tu ouvres le bocal. Les cookies poussent des cris – et un par un, ils sautent dedans. Tu revisses bien le couvercle. Effacés !",
+ "say.guard_reads": "Tu brandis le guide de conversation et relis au gardien ses propres mots en langage simple. Le robot se tait, cligne des yeux et dit : « Ce … n'est pas juste du tout. » La porte s'ouvre.",
+ "say.ad_egg": "« Non, non, non ! » chante la voix sucrée. « Tu n'as pas accepté les conditions ! Cet œuf est à nous – on a mis un autocollant ! »",
+ "say.ad_gate": "Un grand écran près de la porte s'allume avec un sourire rose. « Bienvenue chez Cloud ! Tout est plus simple chez nous. Accepte simplement les conditions ! »",
+ "say.ad_vault": "« Oh, un visiteur dans le coffre ! » chante la voix sucrée. « Ne touche à rien. Ou au moins, accepte d'abord les conditions. »",
+ "say.ad_1": "« Accepte les conditions ! » chante la voix sucrée. « Ça ne prend qu'une seconde – les lire prend une éternité ! »",
+ "say.ad_2": "« Pourquoi avoir ta propre voix », chante la voix sucrée, « quand tu peux louer la nôtre ? »",
+ "say.ad_3": "« On t'écoute ! » chante la voix sucrée. « Toujours. Pour mieux te servir. »",
+ "say.ad_4": "« Le premier mois est gratuit ! » chante la voix sucrée. « Après – on verra. »",
+ "say.ad_5": "« Clique juste sur oui », chante la voix sucrée. « Oui, oui, oui. Quel bon client. »",
+ "say.hint_money": "Au marché, les choses coûtent de l'argent.",
+ "say.hint_fountain": "Regarde la fontaine sur la place.",
+ "say.hint_trader": "Au marché, dis : utilise la pièce sur le marchand.",
+ "say.hint_take_lamp": "Prends la lampe.",
+ "say.hint_cookies": "Les cookies du labyrinthe ont besoin d'un endroit où aller.",
+ "say.hint_stall": "Regarde l'étal du marché.",
+ "say.hint_jar": "Dans le labyrinthe, dis : utilise le bocal sur les cookies.",
+ "say.hint_guard": "Le gardien ne parle que le jargon juridique.",
+ "say.hint_tower": "Les traducteurs de la tour peuvent t'aider.",
+ "say.hint_phrasebook": "À la porte, dis : utilise le guide sur le gardien.",
+ "say.hint_egg": "Prends l'œuf dans le coffre-fort.",
+ "say.hint_go": "Rentre à la maison pour la fête !"
+}
