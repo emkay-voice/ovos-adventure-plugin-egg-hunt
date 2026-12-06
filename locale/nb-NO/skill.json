@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-egg-hunt.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-egg-hunt",
+  "package_name": "ovos-adventure-plugin-egg-hunt",
+  "pip_spec": "ovos-adventure-plugin-egg-hunt",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Eggjakten",
+  "description": "Det gylne stemmeegget er stjålet av Cloud, et firma som vil at alle stemmer skal gå gjennom serverne deres. Hent det tilbake!",
+  "examples": [
+    "spill Eggjakten",
+    "se på fontenen",
+    "ta mynten",
+    "gå til markedet",
+    "hjelp"
+  ],
+  "tags": [
+    "emkay",
+    "eventyr",
+    "spill"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-egg-hunt/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

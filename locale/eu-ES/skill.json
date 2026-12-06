@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-egg-hunt.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-egg-hunt",
+  "package_name": "ovos-adventure-plugin-egg-hunt",
+  "pip_spec": "ovos-adventure-plugin-egg-hunt",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Arrautza Ehiza Handia",
+  "description": "Cloud enpresak, ahots guztiak bere zerbitzarietatik pasatzea nahi duenak, ahotsen urrezko arrautza lapurtu du. Berreskuratu ezazu!",
+  "examples": [
+    "jolastu Arrautza Ehiza Handia",
+    "begiratu iturria",
+    "hartu txanpona",
+    "joan azokara",
+    "laguntza"
+  ],
+  "tags": [
+    "emkay",
+    "abentura",
+    "jokoa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-egg-hunt/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

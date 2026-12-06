@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-egg-hunt.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-egg-hunt",
+  "package_name": "ovos-adventure-plugin-egg-hunt",
+  "pip_spec": "ovos-adventure-plugin-egg-hunt",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "De Grote Eierjacht",
+  "description": "Het gouden Stemmenei is gestolen door Cloud, een bedrijf dat alle stemmen via zijn servers wil laten lopen. Haal het terug!",
+  "examples": [
+    "speel De Grote Eierjacht",
+    "bekijk de fontein",
+    "pak de munt",
+    "ga naar de markt",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "avontuur",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-egg-hunt/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

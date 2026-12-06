@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-egg-hunt.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-egg-hunt",
+  "package_name": "ovos-adventure-plugin-egg-hunt",
+  "pip_spec": "ovos-adventure-plugin-egg-hunt",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "A Gran Procura do Ovo",
+  "description": "Cloud, unha empresa que quere que todas as voces pasen polos seus servidores, roubou o ovo de ouro das voces. Recupérao!",
+  "examples": [
+    "xoga a A Gran Procura do Ovo",
+    "mira a fonte",
+    "colle a moeda",
+    "vai ao mercado",
+    "axuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "xogo"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-egg-hunt/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}
