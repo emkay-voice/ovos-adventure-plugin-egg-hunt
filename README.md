@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#8E244D' width='50' height='50' style='vertical-align:bottom'/> The Great Egg Hunt
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-egg-hunt/main/icon.png' card_color='#8E244D' width='50' height='50' style='vertical-align:bottom'/> The Great Egg Hunt
 
 **Get the golden Voice Egg back from Cloud – and save the Voice Festival.** A voice adventure for
 [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure), in honour of
